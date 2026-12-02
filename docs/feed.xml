@@ -6,7 +6,7 @@
     <atom:link href="https://giovannidad.github.io/rassegna-stampa/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Una breve rassegna stampa indipendente che in meno di 10 minuti ti tiene informato sulle notizie più importanti del giorno. Testi curati con l&#x27;intelligenza artificiale e letti da una voce sintetica.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:23:30 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:19:52 +0100</lastBuildDate>
     <itunes:author>Rassegna Stampa</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -24,6 +24,17 @@
       <link>https://giovannidad.github.io/rassegna-stampa/</link>
     </image>
     <item>
+      <title>Rassegna di mercoledì 2 dicembre 2026</title>
+      <description><![CDATA[<p>Raid russo su Kiev e confine chiuso in Estonia, manovra e banche, attacco ai dati del Ministero della Cultura, sanzione del Garante a Sicuritalia</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/12/01/zelensky-almeno-5-morti-nei-raid-russi-su-kiev.-lanciati-40-missili-e-100_71622656-77ef-48ca-9864-644e78d347b0.html">ANSA - Zelensky, almeno 5 morti nei raid russi su Kiev</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/12/01/in-estonia-scatta-la-chiusura-del-confine-con-la-russia_4420c01e-78e1-4710-8e13-70734714e8be.html">ANSA - Rutte avverte Mosca, l&#x27;Estonia sigilla i confini</a></li><li><a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/01/fonti-nato-mosca-prepara-una-mobilitazione-forse-dopo-linverno_9050cc13-4daa-4d8a-a4c9-cc22b669ebc2.html">ANSA - Fonti Nato, Mosca prepara una mobilitazione</a></li><li><a href="https://ansa.it/sito/notizie/politica/2026/12/01/trattativa-governo-banche-si-apre-il-confronto-sullirap_31406776-8874-4c07-be6b-3ba26efc8a03.html">ANSA - Trattativa governo-banche, confronto sull&#x27;Irap</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/11/28/manovra-al-voto-dal-3-dicembre-i-prossimi-appuntamenti_b666279c-ec11-4b67-a690-245ca6891401.html">ANSA - Manovra al voto dal 3 dicembre</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/01/trump-ad-axios-ho-avuto-unottima-conversazione-con-eisenkot_cb4b220c-d905-4a5b-adc0-d113e677cb72.html">ANSA - Trump ad Axios, ottima conversazione con Eisenkot</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/01/huang-ho-commesso-errori-gravi-ma-non-ho-dato-nessuninformazione-segreta_541e7be3-69d0-433c-9bd5-0fe194aec52a.html">ANSA - Huang, errori gravi ma nessuna informazione segreta</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/02/huang-e-stato-vance-a-chiamare-il-board-di-nvidia-per-farmi-tornare_4185fafc-9159-4ea3-9908-4be7cb9537a4.html">ANSA - Huang, è stato Vance a chiamare il board di Nvidia</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/01/regioni-rinnovare-contratti-sanita-privata-a-rischio-assistenza_a6a58f99-edfb-4984-b3c7-5e97584d8404.html">ANSA - Regioni, rinnovare i contratti della sanità privata</a></li><li><a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/01/accordo-ue-per-ampliare-il-dazio-sul-carbonio-cbam_3cfaae75-04a7-4d31-a663-17ee3fb2157f.html">ANSA - Accordo Ue per ampliare il dazio sul carbonio Cbam</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/02/e-morto-warren-buffett-aveva-96-anni_a681723b-b2a5-42e5-b5b7-5e1757119086.html">ANSA - E&#x27; morto Warren Buffett</a></li><li><a href="https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/">SecurityWeek - React2Keys, 50.000 credenziali rubate</a></li><li><a href="https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/">SecurityWeek - Anthropic e l&#x27;attacco a PQC trovato dall&#x27;AI</a></li><li><a href="https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/">SecurityWeek - Governo canadese, sospetto attacco assistito dall&#x27;AI</a></li><li><a href="https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/">SecurityWeek - JERA, dati esfiltrati</a></li><li><a href="https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/">SecurityWeek - Typo3, vulnerabilità sfruttata</a></li><li><a href="https://www.cybersecurity360.it/nuove-minacce/attacco-al-ministero-della-cultura-sottratti-dati-e-hash-delle-password/">Cybersecurity360 - Attacco al Ministero della Cultura</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/01/geolocalizzazione-dei-lavoratori-garante-sanziona-sicuritalia-per-205-milioni_1c55ea6c-79f7-45a2-94cd-d605ee2113e4.html">ANSA - Garante, sanzione a Sicuritalia per 2,05 milioni</a></li><li><a href="https://ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/01/appello-allue-di-oltre-400-scienziati-ed-esperti-contro-chat-control_2d1fef26-88e2-4074-8569-65ef1183ce75.html">ANSA - Appello di oltre 400 esperti contro Chat control</a></li><li><a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/01/ribera-in-dialogo-con-apple-su-uso-di-siri-nellue_5230d888-6891-455b-8a07-4f4759864212.html">ANSA - Ribera, dialogo con Apple su Siri nell&#x27;Ue</a></li></ul>]]></description>
+      <itunes:summary>Raid russo su Kiev e confine chiuso in Estonia, manovra e banche, attacco ai dati del Ministero della Cultura, sanzione del Garante a Sicuritalia</itunes:summary>
+      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-02.mp3" length="3291408" type="audio/mpeg"/>
+      <guid isPermaLink="false">rassegna-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
+      <itunes:duration>548</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-02.jpg?v=1796188791"/>
+    </item>
+    <item>
       <title>Rassegna di martedì 1 dicembre 2026</title>
       <description><![CDATA[<p>I rilievi della Bce sulla manovra, Sánchez lascia la guida dei socialisti, dati sottratti al Ministero della Cultura, ultima rata del Pnrr</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/economia/2026/11/30/bce-il-prelievo-straordinario-sulle-banche-va-separato-dal-risanamento-di-bilancio_f5d8852a-2e3c-46a8-9016-396c884d7c61.html">ANSA - Bce, il prelievo straordinario sulle banche va separato dal risanamento di bilancio</a></li><li><a href="https://www.lapresse.it/economia/2026/11/30/manovra-2027-bce-misure-fiscale-ricorrenti-aumentano-incertezza-possibile-contenzioso/">LaPresse - Manovra 2027, i rilievi della Bce</a></li><li><a href="https://www.quotidiano.net/politica/manvora-affondo-della-bce-altola-sul-prelievo-alle-banche-e-sullo-spalmacrediti-del-superbonus-9f3f5fae">Quotidiano Nazionale - La Bce su prelievo alle banche e crediti del Superbonus</a></li><li><a href="https://www.ansa.it/sito/notizie/economia/2026/11/30/istat-a-novembre-sale-fiducia-consumatori-cala-per-imprese_019bda31-b785-4afc-8edf-d8ce0cf4a066.html">ANSA - Istat, a novembre sale la fiducia dei consumatori, cala per le imprese</a></li><li><a href="https://askanews.it/2026/11/30/istat-a-novembre-inflazione-stabile-a-55-ma-accelerano-gli-energetici/">askanews - Istat, a novembre inflazione stabile a 5,5%</a></li><li><a href="https://ansa.it/sito/notizie/politica/2026/11/30/meloni-riceve-merz-favorevoli-a-coinvolgere-la-germania-nel-progetto-gcap_ae020a9f-1702-436a-9bcb-fa48f9ef8f47.html">ANSA - Meloni riceve Merz</a></li><li><a href="https://it.euronews.com/2026/11/30/meloni-incontra-merz-a-roma-ucraina-riarmo-e-bilancio-ue-al-centro-dei-colloqui">Euronews - Meloni incontra Merz a Roma</a></li><li><a href="https://www.stampaparlamento.it/2026/11/30/si-riunisce-il-consiglio-supremo-di-difesa-intensificate-le-attivita-ostili-ibride/">Stampa Parlamento - Consiglio supremo di difesa</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/11/30/la-spagna-vira-a-destra-sanchez-si-dimette-da-segretario-del-psoe-e-da-deputato-saro_e41c1862-04f9-41a9-b40b-943413160914.html">ANSA - Sánchez si dimette da segretario del Psoe e da deputato</a></li><li><a href="https://www.ilpost.it/2026/11/30/sanchez-dimesso-segretario-partito-socialista-spagnolo-dopo-sconfitta-elettorale/">Il Post - Sánchez si è dimesso da segretario del Partito Socialista</a></li><li><a href="https://zon.it/sergey-lavrov-negoziati-droni-abbattuti-russia/">ZON - Lavrov esclude tregue durante i negoziati</a></li><li><a href="https://ildomaniditalia.eu/ucraina-lavrov-conferma-trattative-si-cessate-il-fuoco-no/">Il Domani d&#x27;Italia - Lavrov, trattative sì, cessate il fuoco no</a></li><li><a href="https://www.cdt.ch/news/donald-trump-zelensky-al-g20-di-miami-vediamo-che-succede-445834">Corriere del Ticino - Trump su Zelensky al G20 di Miami</a></li><li><a href="https://www.open.online/2026/11/30/israele-netanyahu-manifestazione-eisenkot-arabi-video/">Open - Netanyahu chiama la destra in piazza</a></li><li><a href="https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/explainer-is-israel-s-eisenkot-close-to-forming-a-government">Reuters su Internazionale - Is Israel&#x27;s Eisenkot close to forming a government?</a></li><li><a href="https://cultura.gov.it/comunicato/avviso-agli-interessati-comunicazione-di-una-violazione-dei-dati-personali-data-breach-incidente-del-24-novembre-2026-ai-sensi-dellart-34-del-regolamento-ue-2016679-gdpr">Ministero della Cultura - Comunicazione di violazione dei dati personali</a></li><li><a href="https://www.cybersecurity360.it/nuove-minacce/attacco-al-ministero-della-cultura-sottratti-dati-e-hash-delle-password/">Cybersecurity360 - Attacco al Ministero della Cultura</a></li><li><a href="https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/">SecurityWeek - 4HTTP2SHELL Cacti vulnerability exploited in attacks</a></li><li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-cacti-4http2shell-monitoring-plane-zero-da/">Cloud Security Alliance - Cacti zero-day 4HTTP2SHELL</a></li><li><a href="https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/11/30/nuovo-picco-di-vittime-per-i-ricatti-degli-hacker-italia-quarta-al-mondo_9b3d7ea6-deb4-48bb-b39e-f5f613c61e2e.html">ANSA - Nuovo picco di vittime per i ricatti degli hacker, Italia quarta al mondo</a></li><li><a href="https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414">AP su ABC News - Anthropic delays training of its latest AI model</a></li><li><a href="https://www.dire.it/30-11-2026/1295166-pnrr-via-libera-allultima-rata-da-284-miliardi-meloni-sfida-vinta-orgogliosi-dellitalia/">DIRE - Pnrr, via libera all&#x27;ultima rata da 28,4 miliardi</a></li><li><a href="https://www.lapresse.it/economia/2026/11/30/pnrr-ok-dellue-allultima-rata-litalia-centra-tutti-gli-obiettivi-e-incassa-1944-miliardi/">LaPresse - Pnrr, ok dell&#x27;Ue all&#x27;ultima rata</a></li><li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging">Commissione europea - Accepted Meta&#x27;s commitments under the DSA</a></li><li><a href="https://innovazione.gov.it/notizie/articoli/strategia-cloud-italia-2027-2029-levoluzione-delle-infrastrutture-digitali-del-nostro-paese/">Dipartimento per la trasformazione digitale - Strategia Cloud Italia 2027-2029</a></li><li><a href="https://www.agendadigitale.eu/infrastrutture/strategia-cloud-sovrana-del-governo-tutti-i-punti-aperti/">Agenda Digitale - Strategia cloud del Governo, i punti aperti</a></li><li><a href="https://www.ictsecuritymagazine.com/notizie/ai-act-2-dicembre-2026-divieto-nudification-watermarking/">ICT Security Magazine - AI Act, dal 2 dicembre divieti e marcatura</a></li></ul>]]></description>
       <itunes:summary>I rilievi della Bce sulla manovra, Sánchez lascia la guida dei socialisti, dati sottratti al Ministero della Cultura, ultima rata del Pnrr</itunes:summary>
@@ -32,7 +43,7 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>549</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-01.jpg?v=1796102609"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-01.jpg?v=1796188583"/>
     </item>
     <item>
       <title>Rassegna di lunedì 30 novembre 2026</title>
@@ -43,7 +54,7 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>525</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-30.jpg?v=1796102407"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-30.jpg?v=1796188583"/>
     </item>
     <item>
       <title>Rassegna di venerdì 27 novembre 2026</title>
@@ -54,7 +65,7 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>547</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-27.jpg?v=1796102407"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-27.jpg?v=1796188583"/>
     </item>
     <item>
       <title>Rassegna di giovedì 26 novembre 2026</title>
@@ -65,7 +76,7 @@
       <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>547</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-26.jpg?v=1796102407"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-26.jpg?v=1796188583"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 25 novembre 2026</title>
@@ -76,7 +87,7 @@
       <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>533</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-25.jpg?v=1796102407"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-25.jpg?v=1796188583"/>
     </item>
     <item>
       <title>Rassegna di martedì 24 novembre 2026</title>
@@ -87,7 +98,7 @@
       <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>540</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-24.jpg?v=1796102407"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-24.jpg?v=1796188583"/>
     </item>
     <item>
       <title>Rassegna di lunedì 23 novembre 2026</title>
@@ -98,7 +109,7 @@
       <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>523</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-23.jpg?v=1796102407"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-23.jpg?v=1796188583"/>
     </item>
     <item>
       <title>Rassegna di venerdì 20 novembre 2026</title>
@@ -109,7 +120,7 @@
       <pubDate>Fri, 20 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>545</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-20.jpg?v=1796102407"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-20.jpg?v=1796188583"/>
     </item>
     <item>
       <title>Rassegna di giovedì 19 novembre 2026</title>
@@ -120,18 +131,7 @@
       <pubDate>Thu, 19 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>547</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-19.jpg?v=1796102407"/>
-    </item>
-    <item>
-      <title>Rassegna di mercoledì 18 novembre 2026</title>
-      <description><![CDATA[<p>Manovra e ddl antisemitismo, vertice a tre in Cina, attacchi informatici a Maileva e Optimizely, multa del Garante a Meta, ATP Finals</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/politica/politica.shtml">ANSA - Politica, notizie del 17 e 18 novembre</a></li><li><a href="https://www.riotimesonline.com/europe-intelligence-brief-tuesday-november-17-2026/">Rio Times - Europe Intelligence Brief 17 novembre</a></li><li><a href="https://www.wdbj7.com/2026/11/14/trump-xi-putin-plan-an-unprecedented-joint-meeting-white-house-says/?outputType=amp">AP - Trump, Xi e Putin, incontro a tre</a></li><li><a href="https://cybersecuritynews.com/apache-http-server-rce-exploitation/">Cybersecurity News - Apache HTTP Server, vulnerabilità sfruttata</a></li><li><a href="https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/">SecurityWeek - Optimizely sfruttata per diffondere malware</a></li><li><a href="https://fr.euronews.com/2026/11/15/cyberattaque-sur-maileva-filiale-de-la-poste-22-millions-de-personnes-touchees-par-des-vol">Euronews - Cyberattaque sur Maileva</a></li><li><a href="https://ansa.it/sito/notizie/politica/2026/11/14/garante-805-milioni-di-multa-a-meta-per-luso-di-foto-su-fb-senza-consenso_c28909e5-4d3b-4ec6-9d7c-e23ea349b64d.html">ANSA - Garante, 805 milioni di multa a Meta</a></li><li><a href="https://agendadigitale.eu/sicurezza/meta-805-milioni-di-multa-il-garante-supera-lo-sportello-unico-del-gdpr">Agenda Digitale - Meta, 805 milioni di multa e sportello unico</a></li><li><a href="https://shattered.io/it/ai-act-italia-dlgs-179-2026-acn-agid/">Shattered - AI Act Italia, decreto legislativo 179 del 2026</a></li><li><a href="https://www.livetennis.it/post/475975/atp-finals-2026-torino-i-risultati-completi-con-il-dettaglio-della-terza-giornata-arribage-e-olivetti-battono-luz-e-matos-giovedi-lo-spareggio-con-heliovaara-e-patten-arevalo-e-pavic-rimontano-h/">LiveTennis - ATP Finals 2026, terza giornata</a></li><li><a href="https://www.torino.plus/2026/11/atp-finals-torino-2026-sinner-cobolli-classifica.html">Torino Plus - ATP Finals, Cobolli e classifica</a></li></ul>]]></description>
-      <itunes:summary>Manovra e ddl antisemitismo, vertice a tre in Cina, attacchi informatici a Maileva e Optimizely, multa del Garante a Meta, ATP Finals</itunes:summary>
-      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-11-18.mp3" length="3250944" type="audio/mpeg"/>
-      <guid isPermaLink="false">rassegna-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:30:00 +0100</pubDate>
-      <itunes:duration>541</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-18.jpg?v=1796102407"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-19.jpg?v=1796188583"/>
     </item>
   </channel>
 </rss>
