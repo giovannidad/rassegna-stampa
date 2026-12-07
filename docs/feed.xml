@@ -6,7 +6,7 @@
     <atom:link href="https://giovannidad.github.io/rassegna-stampa/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Una breve rassegna stampa indipendente che in meno di 10 minuti ti tiene informato sulle notizie più importanti del giorno. Testi curati con l&#x27;intelligenza artificiale e letti da una voce sintetica.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:20:36 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:22:57 +0100</lastBuildDate>
     <itunes:author>Rassegna Stampa</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -24,6 +24,17 @@
       <link>https://giovannidad.github.io/rassegna-stampa/</link>
     </image>
     <item>
+      <title>Rassegna di lunedì 7 dicembre 2026</title>
+      <description><![CDATA[<p>Meloni ad Atreju e il piano da 2,5 miliardi sulle bollette, attacchi russi in Ucraina, la NSA sulla crittografia post-quantistica, zero-day e furti di dati, sanzione al Comune di Piacenza.</p><p>Fonti:</p><ul><li><a href="https://www.adnkronos.com/politica/atreju-2026-meloni-intervento_1fr6N5ys0jvnU2L3HBBEq9">Adnkronos - Atreju, Meloni accende il Circo Massimo</a></li><li><a href="https://www.ilfaroonline.it/2026/12/06/meloni-ad-atreju-25-miliardi-per-le-famiglie-e-la-promessa-di-non-mollare-sulle-bollette/662424">IlFaroOnline - Meloni ad Atreju: 2,5 miliardi per le famiglie</a></li><li><a href="https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine">Euronews - EU says recent Russian attacks could be war crimes</a></li><li><a href="https://appianews.it/video-drone-russo-contro-un-albero-di-natale-a-zaporizhzhia-zelensky-due-bimbi-tra-i-5-feriti-nellattacco/">Appia News - Drone russo contro un albero di Natale a Zaporizhzhia</a></li><li><a href="https://www.usnews.com/news/world/articles/2026-12-05/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report">US News - Kremlin says it wants Europeans to clarify their position on Ukraine talks</a></li><li><a href="https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca">Euronews - Hezbollah vows to continue protests indefinitely</a></li><li><a href="https://www.euronews.com/video/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad">Euronews - US military executes Fort Hood shooter Nidal Hasan</a></li><li><a href="https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years">Euronews - China tunnel fire kills 26</a></li><li><a href="https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary">Euronews - Trump names Mike Waltz as new White House press secretary</a></li><li><a href="https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/">SecurityWeek - Governments and tech giants urge faster transition to post-quantum cryptography</a></li><li><a href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/">SecurityWeek - DoorDash user information compromised in AI-assisted attack</a></li><li><a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/">SecurityWeek - JetBrains TeamCity vulnerability exploited one day after disclosure</a></li><li><a href="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">SecurityWeek - Another Acronis Backup plugin zero-day exploited in attacks</a></li><li><a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">SecurityWeek - Foxconn confirms server hack amid 15 million extortion attempt</a></li><li><a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/">SecurityWeek - UK advances targeted ransomware payment ban</a></li><li><a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">SecurityWeek - F5 bets 700 million on AI agent security with Zenity deal</a></li><li><a href="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/">SecurityWeek - Acquia data breach puts customer credentials at risk</a></li><li><a href="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/">SecurityWeek - British spy chief warns of AI catastrophic risks</a></li><li><a href="https://appianews.it/iran-ratcliffe-cia-entro-fine-dicembre-il-regime-a-secco-di-proventi-del-petrolio/">Appia News - Iran, Ratcliffe (Cia): entro fine dicembre il regime a secco di proventi del petrolio</a></li><li><a href="https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties">Euronews - Canadian PM to receive Charlemagne Prize</a></li><li><a href="https://nisper.it/blog/garante-privacy-newsletter-del-27-novembre-2026-videosorveglianza-registro-elettronico-e-responsabili">NisPER - Newsletter del Garante privacy del 27 novembre 2026</a></li></ul>]]></description>
+      <itunes:summary>Meloni ad Atreju e il piano da 2,5 miliardi sulle bollette, attacchi russi in Ucraina, la NSA sulla crittografia post-quantistica, zero-day e furti di dati, sanzione al Comune di Piacenza.</itunes:summary>
+      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-07.mp3" length="3201840" type="audio/mpeg"/>
+      <guid isPermaLink="false">rassegna-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <itunes:duration>533</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-07.jpg?v=1796620977"/>
+    </item>
+    <item>
       <title>Rassegna di venerdì 4 dicembre 2026</title>
       <description><![CDATA[<p>Sciopero generale, Meloni e von der Leyen sul bilancio Ue, raid su Kiev, falle in Linux e Veeam, fondi per la cybersicurezza in manovra</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/economia/2026/12/03/sciopero-di-24-ore-dei-sindacati-di-base-cominciato-quello-per-i-treni_bb99e888-040b-42e5-9421-a132b6ec6bbc.html">ANSA - Sciopero di 24 ore dei sindacati di base</a></li><li><a href="https://www.open.online/2026/12/03/sciopero-generale-venerdi-4-dicembre-treni-aerei-bus-scuola-sanita-fasce-garantite/">Open - Sciopero generale del 4 dicembre, orari e fasce garantite</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/03/meloni-riceve-von-der-leyen-serve-un-accordo-equilibrato-sul-bilancio_4aa4e48f-5900-4697-8e4f-874439aee3d7.html">ANSA - Meloni riceve von der Leyen, serve un accordo equilibrato</a></li><li><a href="https://www.agi.it/politica/news/2026-12-03/meloni-von-der-leyen-bilancio-ue-40295887/">AGI - Meloni e von der Leyen sul bilancio Ue</a></li><li><a href="https://www.ansa.it/sito/notizie/economia/2026/12/03/attacchi-hacker-e-il-conto-del-semestre-ue-arrivano-piu-fondi_bbc6f395-f591-4b6d-8213-f5c1fbcdd695.html">ANSA - Gli emendamenti del governo alla manovra</a></li><li><a href="https://www.adnkronos.com/economia/bici-pet-therapy-e-cavalli-con-banche-e-condoni-le-modifiche-della-manovra-al-voto_4RS4DZ0LQ4Dx3HsGlNge5v">Adnkronos - Il calendario della manovra</a></li><li><a href="https://www.news4jax.com/business/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/">AP - Terzo giorno di raid diurni su Kiev</a></li><li><a href="https://www.rferl.org/a/ukraine-russia-war-deadly-attack-kyiv/33912852.html">RFE/RL - Colpito un centro commerciale a Kiev</a></li><li><a href="https://www.justsecurity.org/166729/early-edition-december-3-2026/">Just Security - Early Edition, 3 dicembre 2026</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/12/03/eisenkot-e-i-partner-pronti-a-formare-un-nuovo-governo-il-prima-possibile_cd529066-edbd-4a81-84eb-b3dcad02339d.html">ANSA - Eisenkot, pronti a formare il nuovo governo</a></li><li><a href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html">The Hacker News - Falla nel kernel Linux e pacchetti IPv6</a></li><li><a href="https://fieldeffect.com/blog/veeam-service-provider-console-vulnerabilities">Field Effect - Vulnerabilità sfruttate in Veeam Service Provider Console</a></li><li><a href="https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/gran-bretagna-vieta-a-ospedali-e-scuole-di-pagare-riscatti-agli-hacker-prima_cd1b9d84-71ff-4938-aad1-b4ab0af190dd.html">ANSA - Londra vuole vietare il pagamento dei riscatti</a></li><li><a href="https://www.eunews.it/2026/12/03/meta-ancora-nel-mirino-ue-non-avrebbe-politiche-contro-gli-annunci-truffa-su-facebook-e-instagram/">Eunews - Meta e gli annunci truffa</a></li><li><a href="https://agenparl.eu/2026/12/03/e-mail-marketing-indesiderato-il-garante-privacy-sanziona-per-120-mila-euro-le-societa-coinvolte/">Agenparl - Il Garante sanziona quattro società per e-mail promozionali</a></li><li><a href="https://it.euronews.com/2026/12/02/europei-non-si-fidano-di-big-tech-sui-dati-ue-valuta-norme-ia-piu-permissive">Euronews - Il sondaggio su intelligenza artificiale e dati personali</a></li></ul>]]></description>
       <itunes:summary>Sciopero generale, Meloni e von der Leyen sul bilancio Ue, raid su Kiev, falle in Linux e Veeam, fondi per la cybersicurezza in manovra</itunes:summary>
@@ -32,7 +43,7 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>551</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-04.jpg?v=1796361636"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-04.jpg?v=1796620790"/>
     </item>
     <item>
       <title>Rassegna di giovedì 3 dicembre 2026</title>
@@ -43,7 +54,7 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>539</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-03.jpg?v=1796361422"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-03.jpg?v=1796620790"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 2 dicembre 2026</title>
@@ -54,7 +65,7 @@
       <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>548</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-02.jpg?v=1796361422"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-02.jpg?v=1796620790"/>
     </item>
     <item>
       <title>Rassegna di martedì 1 dicembre 2026</title>
@@ -65,7 +76,7 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>549</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-01.jpg?v=1796361422"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-01.jpg?v=1796620790"/>
     </item>
     <item>
       <title>Rassegna di lunedì 30 novembre 2026</title>
@@ -76,7 +87,7 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>525</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-30.jpg?v=1796361422"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-30.jpg?v=1796620790"/>
     </item>
     <item>
       <title>Rassegna di venerdì 27 novembre 2026</title>
@@ -87,7 +98,7 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>547</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-27.jpg?v=1796361422"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-27.jpg?v=1796620790"/>
     </item>
     <item>
       <title>Rassegna di giovedì 26 novembre 2026</title>
@@ -98,7 +109,7 @@
       <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>547</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-26.jpg?v=1796361422"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-26.jpg?v=1796620790"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 25 novembre 2026</title>
@@ -109,7 +120,7 @@
       <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>533</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-25.jpg?v=1796361422"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-25.jpg?v=1796620790"/>
     </item>
     <item>
       <title>Rassegna di martedì 24 novembre 2026</title>
@@ -120,18 +131,7 @@
       <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>540</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-24.jpg?v=1796361422"/>
-    </item>
-    <item>
-      <title>Rassegna di lunedì 23 novembre 2026</title>
-      <description><![CDATA[<p>Sciopero generale Cgil e manovra, attacchi russi in Ucraina e telefonata Trump-Putin, falle critiche in F5 BIG-IP e VMware vCenter, Coppa Davis a Bologna</p><p>Fonti:</p><ul><li><a href="https://www.open.online/2026/11/17/sciopero-generale-venerdi-20-novembre-chi-si-ferma-orari-fasce-garanzia/">Open - Sciopero generale venerdì 20 novembre: chi si ferma, orari e fasce di garanzia</a></li><li><a href="https://www.internazionale.it/notizie/2026/11/18/sciopero-generale-italia-cose-da-sapere">Internazionale - Sciopero generale in Italia, cose da sapere</a></li><li><a href="https://www.open.online/2026/11/13/legge-bilancio-26-governo-sindacati/">Open - Legge di bilancio, governo e sindacati</a></li><li><a href="https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/11/23/notiziario-ansamed_6094f98d-43e7-4e50-81c1-a1478425c7b1.html">ANSA - Notiziario Ansamed del 23 novembre 2026</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/11/23/kiev-il-bilancio-dellattacco-russo-a-dymer-e-salito-a-sei-morti_bf97926e-a820-4cea-a536-6f6ffbacd10d.html">ANSA - Kiev, il bilancio dell&#x27;attacco russo a Dymer è salito a sei morti</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/11/22/zelensky-mosca-vuole-isolare-le-regioni-di-odessa-e-dnipro-dalle-fonti-energetiche_6f6dca80-2ecc-4fc3-a5aa-e9a7aaed49a7.html">ANSA - Zelensky, Mosca vuole isolare le regioni di Odessa e Dnipro dalle fonti energetiche</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/11/22/trump-su-truth-chiama-putin-my-friend-scattano-le-polemiche_5b1fb6fb-b72e-417c-9ed6-ef97371e7055.html">ANSA - Trump su Truth chiama Putin My Friend, scattano le polemiche</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/11/23/mosca-putin-e-trump-non-hanno-discusso-della-nomina-di-un-ambasciatore-a-washington_81ae1b4a-b31b-4afe-91eb-6d0db39c2527.html">ANSA - Mosca, Putin e Trump non hanno discusso della nomina di un ambasciatore a Washington</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/11/22/trump-con-la-vittoria-dei-dem-alle-midterm-liran-e-diventato-piu_8194f4ad-d71c-4e0f-b136-dea3dbd3627e.html">ANSA - Trump, con la vittoria dei dem alle midterm l&#x27;Iran è diventato più aggressivo</a></li><li><a href="https://www.euronews.com/video/2026/11/21/ballistic-missile-attack-on-zelenskyys-hometown-kills-two-people">Euronews - Ballistic missile attack on Zelenskyy&#x27;s hometown kills two people</a></li><li><a href="https://www.euronews.com/video/2026/11/21/russian-cargo-ship-struck-by-drone-in-gulf-of-finland-finnish-authorities-say">Euronews - Russian cargo ship struck by drones in Gulf of Finland</a></li><li><a href="https://www.euronews.com/video/2026/11/20/europe-tonight-eu-and-uk-strike-post-brexit-reset-deal-as-russian-missiles-hit-poland">Euronews - Europe Tonight: EU and UK strike post-Brexit reset deal</a></li><li><a href="https://www.euronews.com/video/2026/11/21/thousands-take-to-streets-in-portugal-france-and-spain-over-rising-living-costs">Euronews - Thousands take to streets in Portugal, France and Spain over rising living costs</a></li><li><a href="https://www.euronews.com/video/2026/11/21/five-eu-countries-plan-to-send-migrants-to-rwanda-is-it-legal">Euronews - Five EU countries plan to send migrants to Rwanda. Is it legal?</a></li><li><a href="https://www.euronews.com/video/2026/11/20/turkey-activists-chant-shame-as-cop31-negotiations-falter">Euronews - Activists chant shame as COP31 negotiations falter</a></li><li><a href="https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/">BleepingComputer - F5 releases emergency patches for critical BIG-IP RCE flaws</a></li><li><a href="https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/">BleepingComputer - VMware patches vCenter zero-day exploited in attacks since September</a></li><li><a href="https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10319176">Garante privacy - Newsletter del 12 novembre 2026</a></li><li><a href="https://www.atptour.com/en/scores/current/bologna/8099/live-scores">ATP Tour - Davis Cup Finals, Bologna</a></li></ul>]]></description>
-      <itunes:summary>Sciopero generale Cgil e manovra, attacchi russi in Ucraina e telefonata Trump-Putin, falle critiche in F5 BIG-IP e VMware vCenter, Coppa Davis a Bologna</itunes:summary>
-      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-11-23.mp3" length="3139776" type="audio/mpeg"/>
-      <guid isPermaLink="false">rassegna-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
-      <itunes:duration>523</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-23.jpg?v=1796361422"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-24.jpg?v=1796620790"/>
     </item>
   </channel>
 </rss>
