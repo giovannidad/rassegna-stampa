@@ -6,7 +6,7 @@
     <atom:link href="https://giovannidad.github.io/rassegna-stampa/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Una breve rassegna stampa indipendente che in meno di 10 minuti ti tiene informato sulle notizie più importanti del giorno. Testi curati con l&#x27;intelligenza artificiale e letti da una voce sintetica.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:22:57 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:26:11 +0100</lastBuildDate>
     <itunes:author>Rassegna Stampa</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -24,6 +24,17 @@
       <link>https://giovannidad.github.io/rassegna-stampa/</link>
     </image>
     <item>
+      <title>Rassegna di martedì 8 dicembre 2026</title>
+      <description><![CDATA[<p>Un solo turno a Mirafiori, stallo sui negoziati per l&#x27;Ucraina, zero-day in Microsoft Exchange senza correzione, scadenze IT-Wallet e NIS2 per gli enti.</p><p>Fonti:</p><ul><li><a href="https://www.ilfattoquotidiano.it/2026/12/07/stellantis-mirafiori-turno-interinali-notizie/8595240/">Il Fatto Quotidiano - Mirafiori, da gennaio un solo turno</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/07/centrosinistra-cerca-sprint-su-programma-e-attacca-atreju-divisi-su-le-pen_1fad0dc3-7565-4e36-9e1a-89fd5e9f587e.html">ANSA - Centrosinistra cerca sprint su programma e attacca Atreju</a></li><li><a href="https://ansa.it/sito/notizie/mondo/europa/2026/12/07/verso-un-patto-di-coalizione-tra-i-centristi-alleurocamera_ed887ded-e1f3-4caf-922c-8569ca4f5bb3.html">ANSA - Verso un patto di coalizione tra i centristi all&#x27;Eurocamera</a></li><li><a href="https://news.antiwar.com/2026/12/07/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-new-year/">Antiwar.com - Kremlin says no new Ukraine talks before New Year</a></li><li><a href="https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership">GOV.UK - UK steps up support for Ukraine</a></li><li><a href="https://www.irishtimes.com/world/middle-east/2026/12/07/israels-parliament-to-vote-within-days-on-government-to-replace-netanyahu/">Irish Times - Israel&#x27;s parliament to vote within days on government</a></li><li><a href="https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020">Anadolu - Morning Briefing 7 dicembre 2026</a></li><li><a href="https://whbl.com/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/">Reuters su WHBL - Iran says oil tankers hit mines in Strait of Hormuz</a></li><li><a href="https://www.cert.europa.eu/publications/security-advisories/2026-023/">CERT-EU - Zero-day in Microsoft Exchange Server</a></li><li><a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/">SecurityWeek - Microsoft warns of exploited Exchange zero-day</a></li><li><a href="https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/">SecurityWeek - CISA adds exploited Azure API Management vulnerability to KEV</a></li><li><a href="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/">SecurityWeek - OpenAI, Anthropic confirm cryptographic flaws</a></li><li><a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/">SecurityWeek - US power giant NRG reveals customer data theft</a></li><li><a href="https://www.agendadigitale.eu/cittadinanza-digitale/identita-digitale/it-wallet-cosa-devono-fare-i-comuni-prima-delle-scadenze-2027/">Agenda Digitale - IT-Wallet, cosa devono fare i Comuni</a></li><li><a href="https://www.01net.it/nis2-scadenze-fine-2026-obblighi-cybersecurity-imprese/">01net - NIS2, le scadenze di fine 2026</a></li><li><a href="https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en">EDPB - Azione coordinata 2027 sulle decisioni automatizzate nelle assunzioni</a></li><li><a href="https://lentepubblica.it/pa-digitale/privacy-concorsi-pubblici-agid-multata/">Lentepubblica - Privacy nei concorsi pubblici, AgID multata</a></li></ul>]]></description>
+      <itunes:summary>Un solo turno a Mirafiori, stallo sui negoziati per l&#x27;Ucraina, zero-day in Microsoft Exchange senza correzione, scadenze IT-Wallet e NIS2 per gli enti.</itunes:summary>
+      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-08.mp3" length="3439728" type="audio/mpeg"/>
+      <guid isPermaLink="false">rassegna-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
+      <itunes:duration>573</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-08.jpg?v=1796707570"/>
+    </item>
+    <item>
       <title>Rassegna di lunedì 7 dicembre 2026</title>
       <description><![CDATA[<p>Meloni ad Atreju e il piano da 2,5 miliardi sulle bollette, attacchi russi in Ucraina, la NSA sulla crittografia post-quantistica, zero-day e furti di dati, sanzione al Comune di Piacenza.</p><p>Fonti:</p><ul><li><a href="https://www.adnkronos.com/politica/atreju-2026-meloni-intervento_1fr6N5ys0jvnU2L3HBBEq9">Adnkronos - Atreju, Meloni accende il Circo Massimo</a></li><li><a href="https://www.ilfaroonline.it/2026/12/06/meloni-ad-atreju-25-miliardi-per-le-famiglie-e-la-promessa-di-non-mollare-sulle-bollette/662424">IlFaroOnline - Meloni ad Atreju: 2,5 miliardi per le famiglie</a></li><li><a href="https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine">Euronews - EU says recent Russian attacks could be war crimes</a></li><li><a href="https://appianews.it/video-drone-russo-contro-un-albero-di-natale-a-zaporizhzhia-zelensky-due-bimbi-tra-i-5-feriti-nellattacco/">Appia News - Drone russo contro un albero di Natale a Zaporizhzhia</a></li><li><a href="https://www.usnews.com/news/world/articles/2026-12-05/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report">US News - Kremlin says it wants Europeans to clarify their position on Ukraine talks</a></li><li><a href="https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca">Euronews - Hezbollah vows to continue protests indefinitely</a></li><li><a href="https://www.euronews.com/video/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad">Euronews - US military executes Fort Hood shooter Nidal Hasan</a></li><li><a href="https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years">Euronews - China tunnel fire kills 26</a></li><li><a href="https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary">Euronews - Trump names Mike Waltz as new White House press secretary</a></li><li><a href="https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/">SecurityWeek - Governments and tech giants urge faster transition to post-quantum cryptography</a></li><li><a href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/">SecurityWeek - DoorDash user information compromised in AI-assisted attack</a></li><li><a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/">SecurityWeek - JetBrains TeamCity vulnerability exploited one day after disclosure</a></li><li><a href="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">SecurityWeek - Another Acronis Backup plugin zero-day exploited in attacks</a></li><li><a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">SecurityWeek - Foxconn confirms server hack amid 15 million extortion attempt</a></li><li><a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/">SecurityWeek - UK advances targeted ransomware payment ban</a></li><li><a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">SecurityWeek - F5 bets 700 million on AI agent security with Zenity deal</a></li><li><a href="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/">SecurityWeek - Acquia data breach puts customer credentials at risk</a></li><li><a href="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/">SecurityWeek - British spy chief warns of AI catastrophic risks</a></li><li><a href="https://appianews.it/iran-ratcliffe-cia-entro-fine-dicembre-il-regime-a-secco-di-proventi-del-petrolio/">Appia News - Iran, Ratcliffe (Cia): entro fine dicembre il regime a secco di proventi del petrolio</a></li><li><a href="https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties">Euronews - Canadian PM to receive Charlemagne Prize</a></li><li><a href="https://nisper.it/blog/garante-privacy-newsletter-del-27-novembre-2026-videosorveglianza-registro-elettronico-e-responsabili">NisPER - Newsletter del Garante privacy del 27 novembre 2026</a></li></ul>]]></description>
       <itunes:summary>Meloni ad Atreju e il piano da 2,5 miliardi sulle bollette, attacchi russi in Ucraina, la NSA sulla crittografia post-quantistica, zero-day e furti di dati, sanzione al Comune di Piacenza.</itunes:summary>
@@ -32,7 +43,7 @@
       <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>533</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-07.jpg?v=1796620977"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-07.jpg?v=1796707350"/>
     </item>
     <item>
       <title>Rassegna di venerdì 4 dicembre 2026</title>
@@ -43,7 +54,7 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>551</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-04.jpg?v=1796620790"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-04.jpg?v=1796707350"/>
     </item>
     <item>
       <title>Rassegna di giovedì 3 dicembre 2026</title>
@@ -54,7 +65,7 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>539</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-03.jpg?v=1796620790"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-03.jpg?v=1796707350"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 2 dicembre 2026</title>
@@ -65,7 +76,7 @@
       <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>548</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-02.jpg?v=1796620790"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-02.jpg?v=1796707350"/>
     </item>
     <item>
       <title>Rassegna di martedì 1 dicembre 2026</title>
@@ -76,7 +87,7 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>549</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-01.jpg?v=1796620790"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-01.jpg?v=1796707350"/>
     </item>
     <item>
       <title>Rassegna di lunedì 30 novembre 2026</title>
@@ -87,7 +98,7 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>525</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-30.jpg?v=1796620790"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-30.jpg?v=1796707350"/>
     </item>
     <item>
       <title>Rassegna di venerdì 27 novembre 2026</title>
@@ -98,7 +109,7 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>547</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-27.jpg?v=1796620790"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-27.jpg?v=1796707350"/>
     </item>
     <item>
       <title>Rassegna di giovedì 26 novembre 2026</title>
@@ -109,7 +120,7 @@
       <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>547</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-26.jpg?v=1796620790"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-26.jpg?v=1796707350"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 25 novembre 2026</title>
@@ -120,18 +131,7 @@
       <pubDate>Wed, 25 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>533</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-25.jpg?v=1796620790"/>
-    </item>
-    <item>
-      <title>Rassegna di martedì 24 novembre 2026</title>
-      <description><![CDATA[<p>Attacchi russi nella regione di Kiev e nuove sanzioni Ue, navi russe colpite al largo della Libia, manovra e Conferenza Stato-Città, falla critica Cisco Expressway, linee guida AgID sull&#x27;intelligenza artificiale</p><p>Fonti:</p><ul><li><a href="https://www.euronews.com/2026/11/23/russian-air-strikes-kill-at-least-15-people-across-kyiv-region-ukraine-says">Euronews - Russian air strikes kill at least 15 people across Kyiv region, Ukraine says</a></li><li><a href="https://www.euronews.com/2026/11/23/eu-goes-after-russias-banks-soldiers-and-athletes-in-new-sanctions-package">Euronews - EU goes after Russia&#x27;s banks, soldiers and athletes in new sanctions package</a></li><li><a href="https://www.euronews.com/2026/11/23/merz-says-it-was-a-mistake-not-to-admit-ukraine-into-nato-in-2008">Euronews - Merz says it was a mistake not to admit Ukraine into NATO in 2008</a></li><li><a href="https://www.euronews.com/2026/11/23/un-mission-in-libya-urges-probe-after-russian-ship-hit-by-drones-off-benghazi">Euronews - Ukraine responsible for drone strikes on two Russian ships off Libya, Zelenskyy says</a></li><li><a href="https://www.euronews.com/2026/11/23/sanctions-summits-and-strikes-the-war-in-ukraine-shows-no-sign-of-slowing">Euronews - Sanctions, summits and strikes: The war in Ukraine shows no sign of slowing</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/11/18/meloni-il-24-presiede-la-conferenza-stato-citta-a-p.chigi_ed60f6d4-9482-4b7a-b2ef-270c099e2dd0.html">ANSA - Meloni il 24 presiede la Conferenza Stato-Città a Palazzo Chigi</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/11/19/nuovo-vertice-di-maggioranza-si-cerca-lintesa-sulle-modifiche-alla-manovra_f14af22e-5fa1-4851-b2a1-60f52ce6bb6e.html">ANSA - Nuovo vertice di maggioranza, si cerca l&#x27;intesa sulle modifiche alla manovra</a></li><li><a href="https://www.ansa.it/sito/notizie/economia/2026/11/14/dal-superbonus-alla-sanita-la-carica-degli-emendamenti-alla-manovra_8573b4c5-be0d-4e03-aa95-0c2d6ea8e11c.html">ANSA - Dal superbonus alla sanità, la carica degli emendamenti alla manovra</a></li><li><a href="https://news.un.org/en/story/2026/11/1168858">UN News - Heavy fighting in Ituri traps DR Congo Ebola responders: WHO</a></li><li><a href="https://news.un.org/en/story/2026/11/1168861">UN News - UN chief urges talks on global AI safety framework</a></li><li><a href="https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/">SecurityWeek - SAP NetWeaver, Cisco Expressway Flaws Exploited in Attacks</a></li><li><a href="https://www.studiolegaleprivacy.com/osservatorio-privacy-digital-law-%C2%B7-n-1-%C2%B7-10-novembre-2026/">Studio Legale Privacy - Osservatorio Privacy &amp; Digital Law n. 1, 10 novembre 2026</a></li><li><a href="https://shattered.io/it/ai-act-italia-dlgs-179-2026-acn-agid/">Shattered - AI Act Italia: D.Lgs. 179/2026 in vigore, AgID e ACN</a></li></ul>]]></description>
-      <itunes:summary>Attacchi russi nella regione di Kiev e nuove sanzioni Ue, navi russe colpite al largo della Libia, manovra e Conferenza Stato-Città, falla critica Cisco Expressway, linee guida AgID sull&#x27;intelligenza artificiale</itunes:summary>
-      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-11-24.mp3" length="3240432" type="audio/mpeg"/>
-      <guid isPermaLink="false">rassegna-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +0100</pubDate>
-      <itunes:duration>540</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-24.jpg?v=1796620790"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-25.jpg?v=1796707350"/>
     </item>
   </channel>
 </rss>
