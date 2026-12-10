@@ -6,7 +6,7 @@
     <atom:link href="https://giovannidad.github.io/rassegna-stampa/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Una breve rassegna stampa indipendente che in meno di 10 minuti ti tiene informato sulle notizie più importanti del giorno. Testi curati con l&#x27;intelligenza artificiale e letti da una voce sintetica.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:25:10 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:26:06 +0100</lastBuildDate>
     <itunes:author>Rassegna Stampa</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -24,6 +24,17 @@
       <link>https://giovannidad.github.io/rassegna-stampa/</link>
     </image>
     <item>
+      <title>Rassegna di giovedì 10 dicembre 2026</title>
+      <description><![CDATA[<p>Intesa sui limiti del condono, Meloni in Parlamento, voto sul governo Eisenkot, falla .NET sotto attacco e fermo dell&#x27;anagrafe nazionale sabato.</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/09/condono-riunione-fiume-a-palazzo-chigi.-esclusi-casi-di-inedificabilita-e-aree-a-rischio_ade02969-16f2-47c6-bce1-02b05c884626.html">ANSA - Condono, esclusi casi di inedificabilità e aree a rischio</a></li><li><a href="https://www.ilfattoquotidiano.it/2026/12/09/condono-edilizio-rischio-idrogeologico-manovra-notizie/8597666/">Il Fatto Quotidiano - Condono, opposizioni contro il governo</a></li><li><a href="https://agenparl.eu/2026/12/09/consiglio-europeo-giovedi-alla-camera-comunicazioni-meloni-alle-9-diretta-con-lis/">Agenparl - Consiglio europeo, comunicazioni di Meloni alla Camera</a></li><li><a href="https://ilpoliticoweb.it/meloni-camere-consiglio-europeo-orari-zelensky">Il Politico Web - Meloni alle Camere prima del Consiglio europeo</a></li><li><a href="https://www.kyivpost.com/post/92528">Kyiv Post - NATO officials expect no breakthrough in Brussels talks</a></li><li><a href="https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes">Euronews - Russia hammers two Ukrainian regions</a></li><li><a href="https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government">Al Jazeera - Eisenkot faces Knesset vote</a></li><li><a href="https://www.timesofisrael.com/liveblog-december-09-2026/">Times of Israel - Liveblog 9 dicembre</a></li><li><a href="https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt">Al Jazeera - AfD to lead first far-right state government</a></li><li><a href="https://www.cybersecurity360.it/nuove-minacce/nemesiis-dalla-divulgazione-ai-primi-attacchi-in-meno-di-sei-ore-e-corsa-alle-patch/">Cybersecurity360 - NemesIIS, primi attacchi poche ore dopo la patch</a></li><li><a href="https://cybersecuritynews.com/nemesiis-flaw-under-attack">Cyber Security News - NemesIIS under widespread attack</a></li><li><a href="https://www.sophos.com/en-us/vulnerability-advisories/tpc_01m9e003r066nefbbft86spapy">Sophos - Cisco Secure Email Gateway vulnerability in active exploitation</a></li><li><a href="https://securityonline.info/cisa-kev-catalog-additions-net-f5-bigip-cisco/">SecurityOnline - CISA adds six exploited flaws to KEV</a></li><li><a href="https://genovaquotidiana.com/2026/12/09/attacco-informatico-alla-asl-rhysida-rivendica-il-furto-di-dati-sanitari/">Genova Quotidiana - Attacco informatico alla Asl, Rhysida rivendica</a></li><li><a href="https://www.espansionetv.it/2026/12/09/attacco-informatico-alla-asl2-di-savona-rubati-dati-sanitari-dei-pazienti/">ANSA su Espansione TV - Attacco informatico alla Asl2 di Savona</a></li><li><a href="https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud">Cyber Security News - HashiCorp confirms HCP Terraform breach</a></li><li><a href="https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic">Axios - Google&#x27;s business AI agent can tap OpenAI, Anthropic models</a></li><li><a href="https://comune.tassarolo.al.it/novita/sospensione-temporanea-dei-servizi-anagrafe-anpr-e-stato-civile-ansc-sabato-12-dicembre-2026/">Comune di Tassarolo - Sospensione ANPR e ANSC il 12 dicembre</a></li><li><a href="https://www.sassuolooggi.it/2026/12/09/intervento-tecnico-in-anagrafe-possibili-disagi-sabato-12-dicembre/">Sassuolo Oggi - Intervento tecnico in anagrafe il 12 dicembre</a></li><li><a href="https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/">PPC Land - Meta loses EU court fight over behavioural advertising ban</a></li><li><a href="https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en">Commissione europea - AWS e Azure designati gatekeeper</a></li></ul>]]></description>
+      <itunes:summary>Intesa sui limiti del condono, Meloni in Parlamento, voto sul governo Eisenkot, falla .NET sotto attacco e fermo dell&#x27;anagrafe nazionale sabato.</itunes:summary>
+      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-10.mp3" length="3509280" type="audio/mpeg"/>
+      <guid isPermaLink="false">rassegna-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
+      <itunes:duration>584</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-10.jpg?v=1796880366"/>
+    </item>
+    <item>
       <title>Rassegna di mercoledì 9 dicembre 2026</title>
       <description><![CDATA[<p>Maggioranza divisa dopo Le Pen ad Atreju, stallo sul condono nella manovra, zero day di Exchange senza correzione, attacchi ai Comuni e rinvio dell&#x27;AI Act.</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/08/fazzolari-anche-con-meloni-si-diceva-ue-a-rischio.-le-pen-netta-su-kiev_e89cf43b-a3fe-439a-bc33-854669bd9b1c.html">ANSA - Fazzolari: anche con Meloni si diceva Ue a rischio</a></li><li><a href="https://tg24.sky.it/cronaca/2026/12/08/prime-pagine-quotidiani-oggi-8-dicembre">Sky TG24 - Le prime pagine dei quotidiani di oggi 8 dicembre</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/08/fdi-insiste-sul-condono-stop-ai-vincoli-post-2003.-la-freddezza-della_5267f2e9-1661-44b8-bf53-e75bff27c9e2.html">ANSA - FdI insiste sul condono, stop ai vincoli post 2003</a></li><li><a href="https://ansa.it/sito/notizie/politica/2026/12/08/manovra-tajani-per-forza-italia-imprescindibili-le-risorse-alla-previdenza-del_5267f2e9-1661-44b8-bf53-e75bff27c9e2.html">ANSA - Manovra, Tajani: imprescindibili le risorse alla previdenza del comparto difesa</a></li><li><a href="https://tg24.sky.it/economia/2026/12/08/manovra-2027-legge-di-bilancio-news">Sky TG24 - Manovra, stallo su condono. Confermato stop a spalmacrediti Superbonus</a></li><li><a href="https://www.ansa.it/piemonte/notizie/2026/12/07/cirio-grave-decisione-su-mirafiori-chiesto-incontro-urgente-a-filosa_b629baf2-b7e7-4d26-aac9-09f45f7aeb98.html">ANSA - Cirio, grave decisione su Mirafiori</a></li><li><a href="https://www.ilfattoquotidiano.it/2026/12/07/stellantis-mirafiori-turno-interinali-notizie/8595240/">Il Fatto Quotidiano - Mirafiori, da gennaio un solo turno</a></li><li><a href="https://www.rferl.org/a/ukraine-peace-washington-skeptical-of-putin-russia/33915408.html">RFE/RL - Ukraine peace push stalls as Washington grows skeptical of Putin</a></li><li><a href="https://www.hngn.com/articles/274074/20261208/russian-strike-kills-3-near-vinnytsia-peace-talks-stall.htm">HNGN - Russian strike kills 3 near Vinnytsia as peace talks stall</a></li><li><a href="https://www.fdd.org/overnight-brief/december-8-2026/">FDD - Overnight Brief 8 dicembre 2026</a></li><li><a href="https://www.cert.europa.eu/publications/security-advisories/2026-023/">CERT-EU - Zero-day in Microsoft Exchange Server</a></li><li><a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/">SecurityWeek - Microsoft warns of exploited Exchange zero-day</a></li><li><a href="https://securityonline.info/december-2026-patch-tuesday/">SecurityOnline - December 2026 Patch Tuesday</a></li><li><a href="https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261208/">Cloud Security Alliance - CISO Daily Briefing 8 dicembre 2026</a></li><li><a href="https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/">Cybersecurity360 - Mooney conferma l&#x27;attacco informatico e il furto di dati</a></li><li><a href="https://www.cybersecurity360.it/nuove-minacce/crittografia-post-quantum-lappello-acn-dopo-le-scoperte-sullai/">Cybersecurity360 - Crittografia post-quantum, cosa chiede l&#x27;ACN a PA e imprese</a></li><li><a href="https://ilcittadinomb.it/news/cronaca/desio-attacco-hacker-al-municipio-violati-cinque-account-istituzionali">Il Cittadino - Desio, attacco hacker al municipio</a></li><li><a href="https://www.italiaoggi.it/enti-locali-e-pa/attacchi-hacker-ai-comuni-uno-su-quattro-colpito-e-uno-su-tre-senza-sistemi-di-ripristino-x30kvff0">ItaliaOggi - Attacchi hacker ai Comuni, uno su quattro colpito</a></li><li><a href="https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/10324489">Garante privacy - Newsletter del 27 novembre 2026</a></li><li><a href="https://www.agendadigitale.eu/sicurezza/ai-act-rinviato-perche-il-cda-deve-muoversi-prima-del-2027/">Agenda Digitale - AI Act rinviato, perche il Cda deve muoversi prima del 2027</a></li><li><a href="https://www.ai4business.it/intelligenza-artificiale/ai-act-cosa-cambia-con-il-digital-omnibus-approvato-dal-parlamento-ue/">AI4Business - AI Act, cosa cambia con il Digital Omnibus</a></li></ul>]]></description>
       <itunes:summary>Maggioranza divisa dopo Le Pen ad Atreju, stallo sul condono nella manovra, zero day di Exchange senza correzione, attacchi ai Comuni e rinvio dell&#x27;AI Act.</itunes:summary>
@@ -32,7 +43,7 @@
       <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>516</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-09.jpg?v=1796793909"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-09.jpg?v=1796880171"/>
     </item>
     <item>
       <title>Rassegna di martedì 8 dicembre 2026</title>
@@ -43,7 +54,7 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>573</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-08.jpg?v=1796793687"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-08.jpg?v=1796880171"/>
     </item>
     <item>
       <title>Rassegna di lunedì 7 dicembre 2026</title>
@@ -54,7 +65,7 @@
       <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>533</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-07.jpg?v=1796793687"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-07.jpg?v=1796880171"/>
     </item>
     <item>
       <title>Rassegna di venerdì 4 dicembre 2026</title>
@@ -65,7 +76,7 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>551</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-04.jpg?v=1796793687"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-04.jpg?v=1796880171"/>
     </item>
     <item>
       <title>Rassegna di giovedì 3 dicembre 2026</title>
@@ -76,7 +87,7 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>539</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-03.jpg?v=1796793687"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-03.jpg?v=1796880171"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 2 dicembre 2026</title>
@@ -87,7 +98,7 @@
       <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>548</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-02.jpg?v=1796793687"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-02.jpg?v=1796880171"/>
     </item>
     <item>
       <title>Rassegna di martedì 1 dicembre 2026</title>
@@ -98,7 +109,7 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>549</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-01.jpg?v=1796793687"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-01.jpg?v=1796880171"/>
     </item>
     <item>
       <title>Rassegna di lunedì 30 novembre 2026</title>
@@ -109,7 +120,7 @@
       <pubDate>Mon, 30 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>525</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-30.jpg?v=1796793687"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-30.jpg?v=1796880171"/>
     </item>
     <item>
       <title>Rassegna di venerdì 27 novembre 2026</title>
@@ -120,18 +131,7 @@
       <pubDate>Fri, 27 Nov 2026 06:30:00 +0100</pubDate>
       <itunes:duration>547</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-27.jpg?v=1796793687"/>
-    </item>
-    <item>
-      <title>Rassegna di giovedì 26 novembre 2026</title>
-      <description><![CDATA[<p>Manovra e dazi americani, furto di dati in 82 Comuni fiamminghi, falla in Drupal, nuove regole per Spid e Province, Italia in semifinale di Coppa Davis</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/politica/2026/11/25/manovra-riunione-governo-maggioranza-a-palazzo-chigi-con-mantovano-e-giorgetti_89646261-4185-4169-ae7b-46ca88eab534.html">ANSA - Manovra, riunione governo-maggioranza a Palazzo Chigi</a></li><li><a href="https://www.iltempo.it/news/politica/manovra-il-governo-serra-i-ranghi-stop-a-richieste-e-bandierine-vertice-con-meloni-e-richiamo-sugli-emendamenti/">Il Tempo - Manovra, il governo serra i ranghi</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/11/25/le-opposizioni-attaccano-sulla-manovra-non-faremo-super-segnalati_0a160ad4-e036-475a-80b3-ef1c722dc249.html">ANSA - Le opposizioni sulla manovra, non faremo super segnalati</a></li><li><a href="https://www.ansa.it/sito/notizie/speciali/25-novembre/2026/11/25/mattarella-uscire-da-violenza-e-possibile-non-dipende-solo-dal-coraggio-di-una_41fb8ea3-bf35-4d18-b6f2-6281126d08a1.html">ANSA - Mattarella, uscire dalla violenza è possibile</a></li><li><a href="https://ilglobo.com/news/violenza-sulle-donne-la-camera-approva-la-mozione-della-maggioranza-155238/">Il Globo - Violenza sulle donne, la Camera approva la mozione della maggioranza</a></li><li><a href="https://www.ilfattoquotidiano.it/2026/11/25/femminicidio-mozione-vannacci-governo-notizie/8583705/">Il Fatto Quotidiano - Violenza sulle donne, ok del governo alla mozione di Vannacci</a></li><li><a href="https://ansa.it/sito/notizie/topnews/2026/11/25/fonti-renew-e-socialisti-sospendono-i-negoziati-col-ppe-su-rielezione-vertici_c74e9572-7d4b-44ef-867d-bb524bd6f90b.html">ANSA - Renew e Socialisti sospendono i negoziati col Ppe</a></li><li><a href="https://ansa.it/europa/notizie/rubriche/altrenews/2026/11/25/ansa-box-torna-lasse-ppe-destre-sul-green-strappo-nella_c2add498-616b-4cef-a51c-5e76c5b5fc0f.html">ANSA - Torna l&#x27;asse Ppe-destre sul green, strappo nella maggioranza</a></li><li><a href="https://www.agi.it/estero/news/2026-11-25/ue-trump-nuovi-dazi-usa-40190247/">AGI - L&#x27;Ue avverte Trump, rispetti gli accordi sui dazi</a></li><li><a href="https://www.agi.it/economia/news/2026-11-25/trump-dazi-cina-ue-40186413/">AGI - I nuovi dazi di Trump contro Cina, Ue, India e altre economie</a></li><li><a href="https://www.ilpost.it/2026/11/25/stati-uniti-dazi-novembre-2026/">Il Post - Gli Stati Uniti hanno annunciato nuovi dazi</a></li><li><a href="https://ca.news.yahoo.com/russian-strikes-kill-seven-ukraine-142004136.html">Euronews - Russian strikes kill seven in Ukraine as Kyiv hits three refineries</a></li><li><a href="https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-waiting-for-us-to-set-date-for-new-round-of-peace-talks-with-russia/4137823">Anadolu - Zelenskyy says Ukraine waiting for US to set date for new talks</a></li><li><a href="https://it.euronews.com/2026/11/25/usa-invitano-i-cittadini-a-lasciare-liran-timori-di-rapida-escalation">Euronews - Usa invitano i cittadini a lasciare l&#x27;Iran</a></li><li><a href="https://www.notiziegeopolitiche.net/iran-gli-usa-ordinano-ai-loro-cittadini-di-lasciare-subito-il-paese-non-viaggiate-per-nessuna-ragione/">Notizie Geopolitiche - Iran, gli Usa ordinano ai cittadini di lasciare il Paese</a></li><li><a href="https://www.vrt.be/vrtnws/nl/2026/11/25/gegevens-van-1-2-miljoen-vlamingen-gestolen-door-hackersgroep-gh/">VRT NWS - Gegevens van 1,2 miljoen Vlamingen uit 82 gemeenten gestolen</a></li><li><a href="https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/">SecurityWeek - Drupal flaw found by Anthropic scanner exploited in attacks</a></li><li><a href="https://cvebrief.com/archive/2026/11/25/">CVE Brief - 25 novembre 2026</a></li><li><a href="https://www.cybersecurity360.it/nuove-minacce/cia-violata-sospetti-su-artex-lai-cambia-la-scala-degli-attacchi/">Cybersecurity360 - Cia violata, sospetti su ARTEX</a></li><li><a href="https://www.statoquotidiano.it/25/11/2026/cybercrime-4-521-attacchi-in-italia/1367793/">StatoQuotidiano - Cybercrime, 4.521 attacchi in Italia</a></li><li><a href="https://www.agenziagiornalisticaopinione.it/opinionews/presidenza-consiglio-ministri-palazzo-chigi-riforma-degli-enti-locali-con-elezione-diretta-dei-presidenti-provinciali-digitalizzazione-della-protezione-civile-e-semplificazione-amministrati/">Presidenza del Consiglio, nota ripresa da Agenzia Opinione - Consiglio dei Ministri del 25 novembre</a></li><li><a href="https://www.key4biz.it/spid-se-ne-potra-avere-uno-solo-e-non-piu-12-per-evitare-truffe-ai-cittadini/594415/">Key4biz - Spid, se ne potrà avere uno solo</a></li><li><a href="https://www.open.online/2026/11/25/riforma-province-elezione-diretta-cdm-governo/">Open - La riforma delle Province approvata dal governo</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/11/25/manfredi-anci-riforma-finanza-locale-o-non-potremo-garantire-i-servizi_23c58cbf-350f-4d97-816d-af7b57ba68be.html">ANSA - Manfredi, riforma della finanza locale o non potremo garantire i servizi</a></li><li><a href="https://it.euronews.com/2026/11/25/ue-lancia-il-quantum-act-e-un-fondo-da-50-miliardi-per-tecnologie-quantistiche-e-ia">Euronews - L&#x27;Ue lancia il Quantum Act e un fondo da 50 miliardi</a></li><li><a href="https://www.coindesk.com/it/business/2026/11/25/eu-proposes-usd54-7-billion-fund-for-ai-quantum-startups-alongside-post-quantum-security-push">CoinDesk - Fondo europeo per startup di intelligenza artificiale e quantistica</a></li><li><a href="https://www.atptour.com/en/news/italy-south-korea-davis-cup-2026">ATP Tour - Berrettini e Vavassori help Italy survive South Korea</a></li><li><a href="https://www.corrieredellosport.it/news/tennis/2026/11/25-152834545/italia-cechia_semifinale_coppa_davis_orario_quando_si_gioca_e_dove_vederla_in_tv">Corriere dello Sport - Italia-Cechia, orario della semifinale</a></li></ul>]]></description>
-      <itunes:summary>Manovra e dazi americani, furto di dati in 82 Comuni fiamminghi, falla in Drupal, nuove regole per Spid e Province, Italia in semifinale di Coppa Davis</itunes:summary>
-      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-11-26.mp3" length="3284352" type="audio/mpeg"/>
-      <guid isPermaLink="false">rassegna-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +0100</pubDate>
-      <itunes:duration>547</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-26.jpg?v=1796793687"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-11-27.jpg?v=1796880171"/>
     </item>
   </channel>
 </rss>
