@@ -6,7 +6,7 @@
     <atom:link href="https://giovannidad.github.io/rassegna-stampa/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Una breve rassegna stampa indipendente che in meno di 10 minuti ti tiene informato sulle notizie più importanti del giorno. Testi curati con l&#x27;intelligenza artificiale e letti da una voce sintetica.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:26:05 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:25:13 +0100</lastBuildDate>
     <itunes:author>Rassegna Stampa</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -24,6 +24,17 @@
       <link>https://giovannidad.github.io/rassegna-stampa/</link>
     </image>
     <item>
+      <title>Rassegna di mercoledì 16 dicembre 2026</title>
+      <description><![CDATA[<p>Il G20 si chiude tra le accuse di Trump a Zelensky, missili su Kiev, novità in manovra, falla in VMware sotto attacco e IMU precompilata.</p><p>Fonti:</p><ul><li><a href="https://www.justsecurity.org/178846/early-edition-december-15-2026/">Just Security - Early Edition, intese con India e Vietnam</a></li><li><a href="https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/">Kyiv Independent - Trump on Putin and Zelensky as G20 concludes</a></li><li><a href="https://gsmglobalnews.com/article/d20261215-trumpwatch-xidinner1.html">GSM Global News - Trump and Xi dinner closes G20</a></li><li><a href="https://open.online/2026/12/15/ucraina-zelensky-pronto-farsi-da-parte-se-putin-ferma-guerra-missili-kiev">Open - Zelensky pronto a farsi da parte, missili su Kiev</a></li><li><a href="https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/">Kyiv Independent - Ballistic missiles slam Kyiv during prisoner exchange</a></li><li><a href="https://ansa.it/sito/notizie/topnews/2026/12/15/meloni-decreto-ucraina-va-presentato-ne-parlero-con-salvini-_90fb671c-99ef-48d9-9e8f-a9cd2460dc97.html">ANSA - Meloni, il decreto Ucraina va presentato</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html">ANSA - La manovra cambia</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/15/quota-64-in-manovra-con-un-emendamento-del-governo-al-via-da-maggio-2027_2473adcc-0fcd-41c7-ae7b-43b432d52eba.html">ANSA - Quota 64 in manovra</a></li><li><a href="https://lespresso.it/c/politica/2026/12/15/legge-di-bilancio-manovra-emendamento-condono-silenzio-assenso-pensioni-quota-64/66439">L&#x27;Espresso - Emendamento sul condono e quota 64</a></li><li><a href="https://securityonline.info/cisa-kev-catalog-vmware-vcenter-onlyoffice/">SecurityOnline - CISA adds vCenter and ONLYOFFICE flaws</a></li><li><a href="https://windowsforum.com/news/cisa-flags-exploited-vmware-vcenter-and-onlyoffice-flaws-patch-and-check-for-compromise.457081/">WindowsForum - Exploited VMware vCenter and ONLYOFFICE flaws</a></li><li><a href="https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/">Kyiv Independent - Russian firm used AI to lure foreign recruits</a></li><li><a href="https://www.sbircialanotizia.it/articoli/2026/12/15/attacchi-cyber-italia-checkpoint-acn-agenti-ia-n8k4w/">Sbircia la Notizia - Attacchi cyber in Italia a novembre</a></li><li><a href="https://www.informazionefiscale.it/imu-scadenza-pagamento-precompilata-novita-manovra-2027">Informazione Fiscale - IMU, saldo e precompilata</a></li><li><a href="https://ppc.land/eu-ministers-clear-gdpr-records-exemption-for-firms-under-1-000-staff/">PPC Land - GDPR records exemption approved by EU ministers</a></li><li><a href="https://www.foley.com/insights/publications/2026/12/no-more-default-setting-what-the-edpbs-final-guidance-on-legitimate-interests-means-for-your-business/">Foley - EDPB final guidance on legitimate interests</a></li></ul>]]></description>
+      <itunes:summary>Il G20 si chiude tra le accuse di Trump a Zelensky, missili su Kiev, novità in manovra, falla in VMware sotto attacco e IMU precompilata.</itunes:summary>
+      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-16.mp3" length="3131856" type="audio/mpeg"/>
+      <guid isPermaLink="false">rassegna-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+      <itunes:duration>521</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-16.jpg?v=1797398712"/>
+    </item>
+    <item>
       <title>Rassegna di martedì 15 dicembre 2026</title>
       <description><![CDATA[<p>Scontro tra Putin e gli europei al G20, nuove sanzioni alla Russia, server pubblici sotto attacco e portafoglio digitale europeo.</p><p>Fonti:</p><ul><li><a href="https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit">Euronews - Putin denies invasion of Ukraine at G20 summit</a></li><li><a href="https://tg24.sky.it/mondo/2026/12/14/guerra-ucraina-russia-ultime-notizie-diretta">Sky TG24 - Putin in video al G20, Meloni replica</a></li><li><a href="https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870">ABC News Australia - Putin defends Ukraine war in G20 address</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/14/meloni-a-trump-giusto-parlare-di-economia-ma-da-mosca-il-colpo-piu-duro_33091bb8-6a57-4f35-9063-b393349bed5f.html">ANSA - Meloni a Trump, da Mosca il colpo più duro</a></li><li><a href="https://www.tgcom24.mediaset.it/mondo/g20-miami-oggi-news_120153830-202602k.shtml">TGCOM24 - La cena del G20 a Mar-a-Lago</a></li><li><a href="https://www.yahoo.com/news/politics/articles/trump-gathers-world-leaders-south-063403553.html">Reuters su Yahoo - Trump gathers world leaders for G20</a></li><li><a href="https://sofiaglobe.com/2026/12/14/kallas-eu-foreign-ministers-reach-political-agreement-on-22nd-sanctions-package-on-russia/">The Sofia Globe - EU agreement on 22nd sanctions package</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/kallas-oggi-nuove-sanzioni-alla-russia-e-le-estenderemo-per-tre-anni_8625c05e-a3fb-4ffe-a0d3-ab4c622bcd9b.html">ANSA - Kallas, nuove sanzioni estese per tre anni</a></li><li><a href="https://www.dallaplatea.it/2026/12/15/manovra-nuovi-emendamenti-in-arrivo-le-ipotesi-sul-condono-tra-certificazioni-verifiche-e-standard/">Adnkronos su Dalla Platea - Manovra, le ipotesi sul condono</a></li><li><a href="https://agensocial.it/campo-largo-quattro-ore-e-mezza-di-schlein-e-conte-fonti-interne-si/">AgenSocial - Campo largo, incontro tra Schlein e Conte</a></li><li><a href="https://www.opb.org/article/2026/12/14/earthquake-in-northwest-china-kills-at-least-62/">AP su OPB - Earthquake in northwest China</a></li><li><a href="https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector">Al Jazeera - UK accuses Russia of cyberattack on energy sector</a></li><li><a href="https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks">SecurityWeek - US government servers hacked via NemesIIS</a></li><li><a href="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html">The Hacker News - Etherscan breach via ASP.NET flaws</a></li><li><a href="https://www.acn.gov.it/portale/w/nemesiis-rilevato-sfruttamento-della-vulnerabilita-in-microsoft-.net-framework">ACN - NemesIIS, rilevato sfruttamento</a></li><li><a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html">The Hacker News - Vite bug exploited to plant backdoor</a></li><li><a href="https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/">SecurityWeek - Vite vulnerability exploited before CVE</a></li><li><a href="https://meteoraweb.com/news/grafana-lacn-segnala-una-vulnerabilita-alta-nella-registrazione-utenti-e-chiede-di">Meteoraweb - Grafana, l&#x27;avviso dell&#x27;ACN</a></li><li><a href="https://www.osservatori.net/comunicato/digital-identity/eudi-wallet-italia-europa/">Osservatori Digital Innovation - EUDI Wallet in Italia e in Europa</a></li><li><a href="https://www.agendadigitale.eu/cittadinanza-digitale/identita-digitale/it-wallet-cosa-devono-fare-i-comuni-prima-delle-scadenze-2027/">Agenda Digitale - IT-Wallet, cosa devono fare i Comuni</a></li><li><a href="https://www.eubelius.com/en/news/ai-transparency-rules-under-the-ai-act-the-final-piece-falls-into-place-on-2-december-2026">Eubelius - AI Act transparency rules from 2 December</a></li><li><a href="https://www.complaion.com/resources/guides/ai-act-what-changes-2-december-2026">Complaion - AI Act, what changes from 2 December</a></li><li><a href="https://www.dataprotectionlaw.it/2026/12/11/contitolarita-trattamento-sanzione-garante/">Data Protection Law - Contitolarità, sanzione del Garante</a></li></ul>]]></description>
       <itunes:summary>Scontro tra Putin e gli europei al G20, nuove sanzioni alla Russia, server pubblici sotto attacco e portafoglio digitale europeo.</itunes:summary>
@@ -32,7 +43,7 @@
       <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>517</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-15.jpg?v=1797312365"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-15.jpg?v=1797398497"/>
     </item>
     <item>
       <title>Rassegna di lunedì 14 dicembre 2026</title>
@@ -43,7 +54,7 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>543</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-14.jpg?v=1797312181"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-14.jpg?v=1797398497"/>
     </item>
     <item>
       <title>Rassegna di venerdì 11 dicembre 2026</title>
@@ -54,7 +65,7 @@
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>576</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-11.jpg?v=1797312181"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-11.jpg?v=1797398497"/>
     </item>
     <item>
       <title>Rassegna di giovedì 10 dicembre 2026</title>
@@ -65,7 +76,7 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>584</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-10.jpg?v=1797312181"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-10.jpg?v=1797398497"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 9 dicembre 2026</title>
@@ -76,7 +87,7 @@
       <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>516</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-09.jpg?v=1797312181"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-09.jpg?v=1797398497"/>
     </item>
     <item>
       <title>Rassegna di martedì 8 dicembre 2026</title>
@@ -87,7 +98,7 @@
       <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>573</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-08.jpg?v=1797312181"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-08.jpg?v=1797398497"/>
     </item>
     <item>
       <title>Rassegna di lunedì 7 dicembre 2026</title>
@@ -98,7 +109,7 @@
       <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>533</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-07.jpg?v=1797312181"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-07.jpg?v=1797398497"/>
     </item>
     <item>
       <title>Rassegna di venerdì 4 dicembre 2026</title>
@@ -109,7 +120,7 @@
       <pubDate>Fri, 04 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>551</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-04.jpg?v=1797312181"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-04.jpg?v=1797398497"/>
     </item>
     <item>
       <title>Rassegna di giovedì 3 dicembre 2026</title>
@@ -120,18 +131,7 @@
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>539</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-03.jpg?v=1797312181"/>
-    </item>
-    <item>
-      <title>Rassegna di mercoledì 2 dicembre 2026</title>
-      <description><![CDATA[<p>Raid russo su Kiev e confine chiuso in Estonia, manovra e banche, attacco ai dati del Ministero della Cultura, sanzione del Garante a Sicuritalia</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/12/01/zelensky-almeno-5-morti-nei-raid-russi-su-kiev.-lanciati-40-missili-e-100_71622656-77ef-48ca-9864-644e78d347b0.html">ANSA - Zelensky, almeno 5 morti nei raid russi su Kiev</a></li><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/12/01/in-estonia-scatta-la-chiusura-del-confine-con-la-russia_4420c01e-78e1-4710-8e13-70734714e8be.html">ANSA - Rutte avverte Mosca, l&#x27;Estonia sigilla i confini</a></li><li><a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/01/fonti-nato-mosca-prepara-una-mobilitazione-forse-dopo-linverno_9050cc13-4daa-4d8a-a4c9-cc22b669ebc2.html">ANSA - Fonti Nato, Mosca prepara una mobilitazione</a></li><li><a href="https://ansa.it/sito/notizie/politica/2026/12/01/trattativa-governo-banche-si-apre-il-confronto-sullirap_31406776-8874-4c07-be6b-3ba26efc8a03.html">ANSA - Trattativa governo-banche, confronto sull&#x27;Irap</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/11/28/manovra-al-voto-dal-3-dicembre-i-prossimi-appuntamenti_b666279c-ec11-4b67-a690-245ca6891401.html">ANSA - Manovra al voto dal 3 dicembre</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/01/trump-ad-axios-ho-avuto-unottima-conversazione-con-eisenkot_cb4b220c-d905-4a5b-adc0-d113e677cb72.html">ANSA - Trump ad Axios, ottima conversazione con Eisenkot</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/01/huang-ho-commesso-errori-gravi-ma-non-ho-dato-nessuninformazione-segreta_541e7be3-69d0-433c-9bd5-0fe194aec52a.html">ANSA - Huang, errori gravi ma nessuna informazione segreta</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/02/huang-e-stato-vance-a-chiamare-il-board-di-nvidia-per-farmi-tornare_4185fafc-9159-4ea3-9908-4be7cb9537a4.html">ANSA - Huang, è stato Vance a chiamare il board di Nvidia</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/01/regioni-rinnovare-contratti-sanita-privata-a-rischio-assistenza_a6a58f99-edfb-4984-b3c7-5e97584d8404.html">ANSA - Regioni, rinnovare i contratti della sanità privata</a></li><li><a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/01/accordo-ue-per-ampliare-il-dazio-sul-carbonio-cbam_3cfaae75-04a7-4d31-a663-17ee3fb2157f.html">ANSA - Accordo Ue per ampliare il dazio sul carbonio Cbam</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/02/e-morto-warren-buffett-aveva-96-anni_a681723b-b2a5-42e5-b5b7-5e1757119086.html">ANSA - E&#x27; morto Warren Buffett</a></li><li><a href="https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/">SecurityWeek - React2Keys, 50.000 credenziali rubate</a></li><li><a href="https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/">SecurityWeek - Anthropic e l&#x27;attacco a PQC trovato dall&#x27;AI</a></li><li><a href="https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/">SecurityWeek - Governo canadese, sospetto attacco assistito dall&#x27;AI</a></li><li><a href="https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/">SecurityWeek - JERA, dati esfiltrati</a></li><li><a href="https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/">SecurityWeek - Typo3, vulnerabilità sfruttata</a></li><li><a href="https://www.cybersecurity360.it/nuove-minacce/attacco-al-ministero-della-cultura-sottratti-dati-e-hash-delle-password/">Cybersecurity360 - Attacco al Ministero della Cultura</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/01/geolocalizzazione-dei-lavoratori-garante-sanziona-sicuritalia-per-205-milioni_1c55ea6c-79f7-45a2-94cd-d605ee2113e4.html">ANSA - Garante, sanzione a Sicuritalia per 2,05 milioni</a></li><li><a href="https://ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/01/appello-allue-di-oltre-400-scienziati-ed-esperti-contro-chat-control_2d1fef26-88e2-4074-8569-65ef1183ce75.html">ANSA - Appello di oltre 400 esperti contro Chat control</a></li><li><a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/01/ribera-in-dialogo-con-apple-su-uso-di-siri-nellue_5230d888-6891-455b-8a07-4f4759864212.html">ANSA - Ribera, dialogo con Apple su Siri nell&#x27;Ue</a></li></ul>]]></description>
-      <itunes:summary>Raid russo su Kiev e confine chiuso in Estonia, manovra e banche, attacco ai dati del Ministero della Cultura, sanzione del Garante a Sicuritalia</itunes:summary>
-      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-02.mp3" length="3291408" type="audio/mpeg"/>
-      <guid isPermaLink="false">rassegna-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0100</pubDate>
-      <itunes:duration>548</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-02.jpg?v=1797312181"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-03.jpg?v=1797398497"/>
     </item>
   </channel>
 </rss>
