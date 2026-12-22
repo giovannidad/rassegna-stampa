@@ -6,7 +6,7 @@
     <atom:link href="https://giovannidad.github.io/rassegna-stampa/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Una breve rassegna stampa indipendente che in meno di 10 minuti ti tiene informato sulle notizie più importanti del giorno. Testi curati con l&#x27;intelligenza artificiale e letti da una voce sintetica.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:18:03 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:22:48 +0100</lastBuildDate>
     <itunes:author>Rassegna Stampa</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -24,6 +24,17 @@
       <link>https://giovannidad.github.io/rassegna-stampa/</link>
     </image>
     <item>
+      <title>Rassegna di martedì 22 dicembre 2026</title>
+      <description><![CDATA[<p>Fiducia sulla manovra e intesa nel campo largo, vertice Ue-Ucraina e pressioni Usa, attacco ransomware a Orlen, Ivanti e Keycloak, sanzioni del Garante ai Comuni</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html">ANSA - Il campo largo trova l&#x27;intesa sul programma, sintesi per l&#x27;Italia</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_f64fc55e-b7bc-46b0-8542-eef7578f409c.html">ANSA - Il governo incassa la fiducia alla Camera sulla manovra, 216 i si</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-informazione-e-bene-comune-va-garantita-anche-contro-le-fake-news_ba076749-aed8-467b-8b5b-60f205975623.html">ANSA - Mattarella, informazione e bene comune</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_1b925992-0522-4c67-a2d0-119a7d4690d3.html">ANSA - Politico, ultimatum Usa all&#x27;Europa</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-consiglio-di-sicurezza-dice-si-a-pollard-segretaria-generale-onu-ad-interim_75422412-6b19-4f40-ad82-f382c1f63b7c.html">ANSA - Il Consiglio di Sicurezza dice si a Pollard Segretaria Generale Onu ad interim</a></li><li><a href="https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-congresso-usa-approva-i-controlli-per-lexport-di-chip-per-lia_2111258d-ec1c-40f1-87d6-cdfed4974a27.html">ANSA - Il Congresso Usa approva i controlli per l&#x27;export di chip per l&#x27;IA</a></li><li><a href="https://www.umbriajournaltv.it/rassegna-stampa-22-dicembre-2026-mattarella-migranti/">Umbria Journal - Rassegna stampa 22 dicembre 2026</a></li><li><a href="https://www.wcax.com/2026/12/17/european-union-leaders-rally-behind-zelenskyy-us-moves-closer-putin/">AP via WCAX - European Union leaders rally behind Zelenskyy</a></li><li><a href="https://www.eunews.it/en/2026/12/14/weekend-round-up-war-in-ukraine-brief-eu/">Eunews - Ukraine seeks more Patriot interceptors</a></li><li><a href="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions">The Record - Poland Orlen Tauron cyber incidents</a></li><li><a href="https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/">Cybersecurity News - Ivanti suspends cloud ITSM</a></li><li><a href="https://www.defconlevel.com/alert/2026-12-17-2026-029-critical-vulnerability-in-keycloak">CERT-EU via DefconLevel - Critical vulnerability in Keycloak</a></li><li><a href="https://www.agendadigitale.eu/intelligenza-artificiale-ai/perche-laeronautica-lancia-lallarme-sugli-attacchi-con-agenti-ai/">Agenda Digitale - Perche l&#x27;Aeronautica lancia l&#x27;allarme sugli attacchi con agenti AI</a></li><li><a href="https://securityboulevard.com/2026/12/daily-ot-security-news-december-21-2026/">Security Boulevard - Daily OT Security News 21 dicembre 2026</a></li><li><a href="https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10324489">Garante privacy - Newsletter del 27 novembre 2026</a></li><li><a href="https://www.garanteprivacy.it/garante/doc.jsp?ID=10324586">Garante privacy - Provvedimento n. 820 del 12 novembre 2026</a></li></ul>]]></description>
+      <itunes:summary>Fiducia sulla manovra e intesa nel campo largo, vertice Ue-Ucraina e pressioni Usa, attacco ransomware a Orlen, Ivanti e Keycloak, sanzioni del Garante ai Comuni</itunes:summary>
+      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-22.mp3" length="3117600" type="audio/mpeg"/>
+      <guid isPermaLink="false">rassegna-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+      <itunes:duration>519</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-22.jpg?v=1797916967"/>
+    </item>
+    <item>
       <title>Rassegna di lunedì 21 dicembre 2026</title>
       <description><![CDATA[<p>Manovra alla Camera con la fiducia, Trump e le truppe in Corea del Sud, attacco informatico a Orlen, chiusura del PNRR e condono edilizio per i Comuni</p><p>Fonti:</p><ul><li><a href="https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN">Adnkronos - Manovra, il governo pone la fiducia: martedì il voto</a></li><li><a href="https://www.rifday.it/2026/12/20/manovra-2027-il-testo-gia-in-aula-alla-camera-martedi-22-in-serata-il-voto-finale-con-fiducia">RIFday - Manovra 2027, il testo già in Aula alla Camera</a></li><li><a href="https://today.zhudong.net/en/2026-12-19.html">World News Today 2026-12-19 (sintesi di Reuters, AP, Kyodo, AFP)</a></li><li><a href="https://thenextweb.com/news/orlen-cyberattack-plock-refinery-gas-trading">The Next Web - Cyberattack on Poland&#x27;s Orlen cuts refinery systems and halts gas trading</a></li><li><a href="https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html">Security Affairs - Poland&#x27;s Energy Sector Faces Another Cyberattack</a></li><li><a href="https://www.agendadigitale.eu/cittadinanza-digitale/la-fine-del-pnrr-e-il-futuro-incompiuto-della-digitalizzazione-italiana/">Agenda Digitale - La fine del PNRR e il futuro incompiuto della digitalizzazione italiana</a></li><li><a href="https://www.ambito.it/pnrr-per-i-comuni-cosa-cambia-dopo-la-chiusura-degli-interventi/">Ambito - PNRR per i Comuni: cosa cambia dopo la chiusura</a></li></ul>]]></description>
       <itunes:summary>Manovra alla Camera con la fiducia, Trump e le truppe in Corea del Sud, attacco informatico a Orlen, chiusura del PNRR e condono edilizio per i Comuni</itunes:summary>
@@ -32,7 +43,7 @@
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>526</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-21.jpg?v=1797830282"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-21.jpg?v=1797916815"/>
     </item>
     <item>
       <title>Rassegna di venerdì 18 dicembre 2026</title>
@@ -43,7 +54,7 @@
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>536</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-18.jpg?v=1797830108"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-18.jpg?v=1797916815"/>
     </item>
     <item>
       <title>Rassegna di giovedì 17 dicembre 2026</title>
@@ -54,7 +65,7 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>539</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-17.jpg?v=1797830108"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-17.jpg?v=1797916815"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 16 dicembre 2026</title>
@@ -65,7 +76,7 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>521</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-16.jpg?v=1797830108"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-16.jpg?v=1797916815"/>
     </item>
     <item>
       <title>Rassegna di martedì 15 dicembre 2026</title>
@@ -76,7 +87,7 @@
       <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>517</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-15.jpg?v=1797830108"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-15.jpg?v=1797916815"/>
     </item>
     <item>
       <title>Rassegna di lunedì 14 dicembre 2026</title>
@@ -87,7 +98,7 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>543</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-14.jpg?v=1797830108"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-14.jpg?v=1797916815"/>
     </item>
     <item>
       <title>Rassegna di venerdì 11 dicembre 2026</title>
@@ -98,7 +109,7 @@
       <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>576</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-11.jpg?v=1797830108"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-11.jpg?v=1797916815"/>
     </item>
     <item>
       <title>Rassegna di giovedì 10 dicembre 2026</title>
@@ -109,7 +120,7 @@
       <pubDate>Thu, 10 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>584</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-10.jpg?v=1797830108"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-10.jpg?v=1797916815"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 9 dicembre 2026</title>
@@ -120,18 +131,7 @@
       <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>516</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-09.jpg?v=1797830108"/>
-    </item>
-    <item>
-      <title>Rassegna di martedì 8 dicembre 2026</title>
-      <description><![CDATA[<p>Un solo turno a Mirafiori, stallo sui negoziati per l&#x27;Ucraina, zero-day in Microsoft Exchange senza correzione, scadenze IT-Wallet e NIS2 per gli enti.</p><p>Fonti:</p><ul><li><a href="https://www.ilfattoquotidiano.it/2026/12/07/stellantis-mirafiori-turno-interinali-notizie/8595240/">Il Fatto Quotidiano - Mirafiori, da gennaio un solo turno</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/07/centrosinistra-cerca-sprint-su-programma-e-attacca-atreju-divisi-su-le-pen_1fad0dc3-7565-4e36-9e1a-89fd5e9f587e.html">ANSA - Centrosinistra cerca sprint su programma e attacca Atreju</a></li><li><a href="https://ansa.it/sito/notizie/mondo/europa/2026/12/07/verso-un-patto-di-coalizione-tra-i-centristi-alleurocamera_ed887ded-e1f3-4caf-922c-8569ca4f5bb3.html">ANSA - Verso un patto di coalizione tra i centristi all&#x27;Eurocamera</a></li><li><a href="https://news.antiwar.com/2026/12/07/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-new-year/">Antiwar.com - Kremlin says no new Ukraine talks before New Year</a></li><li><a href="https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership">GOV.UK - UK steps up support for Ukraine</a></li><li><a href="https://www.irishtimes.com/world/middle-east/2026/12/07/israels-parliament-to-vote-within-days-on-government-to-replace-netanyahu/">Irish Times - Israel&#x27;s parliament to vote within days on government</a></li><li><a href="https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020">Anadolu - Morning Briefing 7 dicembre 2026</a></li><li><a href="https://whbl.com/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/">Reuters su WHBL - Iran says oil tankers hit mines in Strait of Hormuz</a></li><li><a href="https://www.cert.europa.eu/publications/security-advisories/2026-023/">CERT-EU - Zero-day in Microsoft Exchange Server</a></li><li><a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/">SecurityWeek - Microsoft warns of exploited Exchange zero-day</a></li><li><a href="https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/">SecurityWeek - CISA adds exploited Azure API Management vulnerability to KEV</a></li><li><a href="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/">SecurityWeek - OpenAI, Anthropic confirm cryptographic flaws</a></li><li><a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/">SecurityWeek - US power giant NRG reveals customer data theft</a></li><li><a href="https://www.agendadigitale.eu/cittadinanza-digitale/identita-digitale/it-wallet-cosa-devono-fare-i-comuni-prima-delle-scadenze-2027/">Agenda Digitale - IT-Wallet, cosa devono fare i Comuni</a></li><li><a href="https://www.01net.it/nis2-scadenze-fine-2026-obblighi-cybersecurity-imprese/">01net - NIS2, le scadenze di fine 2026</a></li><li><a href="https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en">EDPB - Azione coordinata 2027 sulle decisioni automatizzate nelle assunzioni</a></li><li><a href="https://lentepubblica.it/pa-digitale/privacy-concorsi-pubblici-agid-multata/">Lentepubblica - Privacy nei concorsi pubblici, AgID multata</a></li></ul>]]></description>
-      <itunes:summary>Un solo turno a Mirafiori, stallo sui negoziati per l&#x27;Ucraina, zero-day in Microsoft Exchange senza correzione, scadenze IT-Wallet e NIS2 per gli enti.</itunes:summary>
-      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-08.mp3" length="3439728" type="audio/mpeg"/>
-      <guid isPermaLink="false">rassegna-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:00 +0100</pubDate>
-      <itunes:duration>573</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-08.jpg?v=1797830108"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-09.jpg?v=1797916815"/>
     </item>
   </channel>
 </rss>
