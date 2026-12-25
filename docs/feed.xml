@@ -6,7 +6,7 @@
     <atom:link href="https://giovannidad.github.io/rassegna-stampa/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Una breve rassegna stampa indipendente che in meno di 10 minuti ti tiene informato sulle notizie più importanti del giorno. Testi curati con l&#x27;intelligenza artificiale e letti da una voce sintetica.</description>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:19:21 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:22:13 +0100</lastBuildDate>
     <itunes:author>Rassegna Stampa</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -24,6 +24,17 @@
       <link>https://giovannidad.github.io/rassegna-stampa/</link>
     </image>
     <item>
+      <title>Rassegna di venerdì 25 dicembre 2026</title>
+      <description><![CDATA[<p>Tregua di Natale in Ucraina tra accuse di violazioni, manovra al Senato entro il trentuno dicembre, falle Movable Type, CatDV e Trellix, scadenza dei progetti PA digitale 2026</p><p>Fonti:</p><ul><li><a href="https://www.fanpage.it/esteri/lucraina-e-la-fragile-tregua-di-natale-kiev-denuncia-bombe-e-morti-putin-nega-e-gela-tutti-nessuna-proroga/">Fanpage - L&#x27;Ucraina e la fragile tregua di Natale, Kiev denuncia bombe e morti, Putin nega</a></li><li><a href="https://lespresso.it/c/mondo/2026/12/24/russia-ucraina-notizie-oggi-guerra-tregua-di-natale-cessate-il-fuoco-violazioni/66646">L&#x27;Espresso - Comincia la tregua di Natale, Zelensky: sia estesa per le prossime due settimane</a></li><li><a href="https://www.dire.it/23-12-2026/1302464-ucraina-al-via-stasera-alle-22-la-prima-tregua-di-natale-ma-la-vigilia-e-segnata-da-nuovi-raid-morte-una-donna-e-due-bambine/">Agenzia Dire - Ucraina, al via la prima tregua di Natale</a></li><li><a href="https://www.rsi.ch/info/mondo/%E2%80%9CLa-pace-del-Natale-in-tutto-il-mondo%E2%80%9D--4342903.html">RSI - La pace del Natale in tutto il mondo</a></li><li><a href="https://www.quotidiano.net/politica/via-libera-al-decreto-milleproroghe-lh7vekng">Quotidiano Nazionale - Via libera alla manovra: 210 sì e 139 contrari, il testo passa al Senato</a></li><li><a href="https://www.avvenire.it/politica/manovra-via-libera-della-camera-e-lo-scontro-tra-maggioranza-e-opposizioni-assomiglia-alla-campagna-elettorale_117553">Avvenire - Manovra, via libera della Camera</a></li><li><a href="https://lespresso.it/c/mondo/2026/12/24/spagna-boicottaggio-eurovision-israele-genocidio-gaza/66648">L&#x27;Espresso - Spagna, RTVE boicotta l&#x27;Eurovision 2027</a></li><li><a href="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/">SecurityWeek - Three Movable Type Vulnerabilities Exploited in Attacks</a></li><li><a href="https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/">SecurityWeek - CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a></li><li><a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/">SecurityWeek - Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</a></li><li><a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">SecurityWeek - ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a></li><li><a href="https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/">SecurityWeek - Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</a></li><li><a href="https://securityboulevard.com/2026/12/daily-ot-security-news-december-23-2026/">Security Boulevard - Daily OT Security News, 23 dicembre 2026</a></li><li><a href="https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits">The Record - SpaceX confirms it imposed speed limit that cut off Ukrainian drones</a></li><li><a href="https://www.regulation-ai.eu/en/omnibus/">Regulation AI - Digital Omnibus on AI, Regulation (EU) 2026/1744</a></li><li><a href="https://www.iltecbiella.it/blog/pa-digitale-2026-comuni-chiudere-progetti-31-dicembre/">ILTEC Biella - PA digitale 2026, chiudere i progetti entro il trentuno dicembre</a></li></ul>]]></description>
+      <itunes:summary>Tregua di Natale in Ucraina tra accuse di violazioni, manovra al Senato entro il trentuno dicembre, falle Movable Type, CatDV e Trellix, scadenza dei progetti PA digitale 2026</itunes:summary>
+      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-25.mp3" length="3138048" type="audio/mpeg"/>
+      <guid isPermaLink="false">rassegna-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0100</pubDate>
+      <itunes:duration>523</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-25.jpg?v=1798176132"/>
+    </item>
+    <item>
       <title>Rassegna di giovedì 24 dicembre 2026</title>
       <description><![CDATA[<p>Tregua di Natale tra Russia e Ucraina dopo una notte di attacchi, manovra al Senato e voto anticipato, falle ServiceNow, Apple e Cisco sfruttate, multa del Garante a trovanumeri.com e nuovi divieti dell&#x27;AI Act</p><p>Fonti:</p><ul><li><a href="https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html">ANSA - Scatta la tregua di Natale di 48 ore, prima missili e sangue in Ucraina</a></li><li><a href="https://www.quotidianodelsud.it/2026/12/24/ucraina-russia-tregua-di-natale-in-vigore-telefonata-tra-papa-leone-xiv-e-zelensky-sia-linizio-della-de-escalation">Adnkronos - Ucraina-Russia, tregua di Natale in vigore, telefonata Papa-Zelensky</a></li><li><a href="https://www.firstonline.info/manovra-2027-la-camera-approva-ora-la-partita-si-sposta-al-senato-ancora-aperti-i-nodi-su-condono-conti-correnti-e-idroelettrico/">FIRSTonline - Manovra 2027, la Camera approva, ora il Senato</a></li><li><a href="https://www.fanpage.it/live/manovra-2027-ultime-notizie-diretta-23-dicembre/">Fanpage - Manovra, le ultime novità dopo il via libera della Camera</a></li><li><a href="https://www.quotidiano.net/politica/elezioni-anticipate-spunta-la-data-del-23-maggio-salvini-b1e0c51e">Il Quotidiano - Elezioni anticipate, spunta la data del 23 maggio</a></li><li><a href="https://www.ilgiornale.it/news/governo/meloni-incassa-manovra-e-unita-ora-le-partite-libia-e-consulta/">Il Giornale - Meloni incassa manovra e unità, ora le partite Libia e Consulta</a></li><li><a href="https://www.dire.it/22-12-2026/1302084-tg-politico-parlamentare-edizione-del-22-dicembre-2026/">Agenzia Dire - Tg politico parlamentare del 22 dicembre 2026</a></li><li><a href="https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/">Infosecurity Magazine - CISA sets Christmas Day deadline for ServiceNow zero-day fix</a></li><li><a href="https://www.scworld.com/brief/cisa-adds-servicenow-and-apple-vulnerabilities-to-known-exploited-catalog">SC Media - CISA adds ServiceNow and Apple vulnerabilities to known exploited catalog</a></li><li><a href="https://buttondown.com/exploit-bulletin/archive/the-exploit-bulletin-thursday-december-17-2026-9/">The Exploit Bulletin - 17 dicembre 2026</a></li><li><a href="https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10334505">Garante privacy - Sanzione di 70.000 euro a trovanumeri.com</a></li><li><a href="https://www.sbircialanotizia.it/articoli/2026/12/21/garante-privacy-trovanumeri-70mila-scraping-k9x4m/">Sbircia la Notizia - TrovaNumeri, multa da 70.000 euro dal Garante Privacy</a></li><li><a href="https://www.regulation-ai.eu/en/omnibus/">Regulation AI - Digital Omnibus on AI, Regulation (EU) 2026/1744</a></li><li><a href="https://www.studiolegaleprivacy.com/osservatorio-privacy-digital-law-%C2%B7-n-3-%C2%B7-9-dicembre-2026/">Studio Legale Privacy - Osservatorio Privacy e Digital Law n. 3</a></li></ul>]]></description>
       <itunes:summary>Tregua di Natale tra Russia e Ucraina dopo una notte di attacchi, manovra al Senato e voto anticipato, falle ServiceNow, Apple e Cisco sfruttate, multa del Garante a trovanumeri.com e nuovi divieti dell&#x27;AI Act</itunes:summary>
@@ -32,7 +43,7 @@
       <pubDate>Thu, 24 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>525</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-24.jpg?v=1798089561"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-24.jpg?v=1798175950"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 23 dicembre 2026</title>
@@ -43,7 +54,7 @@
       <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>535</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-23.jpg?v=1798089344"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-23.jpg?v=1798175950"/>
     </item>
     <item>
       <title>Rassegna di martedì 22 dicembre 2026</title>
@@ -54,7 +65,7 @@
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>519</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-22.jpg?v=1798089344"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-22.jpg?v=1798175950"/>
     </item>
     <item>
       <title>Rassegna di lunedì 21 dicembre 2026</title>
@@ -65,7 +76,7 @@
       <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>526</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-21.jpg?v=1798089344"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-21.jpg?v=1798175950"/>
     </item>
     <item>
       <title>Rassegna di venerdì 18 dicembre 2026</title>
@@ -76,7 +87,7 @@
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>536</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-18.jpg?v=1798089344"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-18.jpg?v=1798175950"/>
     </item>
     <item>
       <title>Rassegna di giovedì 17 dicembre 2026</title>
@@ -87,7 +98,7 @@
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>539</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-17.jpg?v=1798089344"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-17.jpg?v=1798175950"/>
     </item>
     <item>
       <title>Rassegna di mercoledì 16 dicembre 2026</title>
@@ -98,7 +109,7 @@
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>521</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-16.jpg?v=1798089344"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-16.jpg?v=1798175950"/>
     </item>
     <item>
       <title>Rassegna di martedì 15 dicembre 2026</title>
@@ -109,7 +120,7 @@
       <pubDate>Tue, 15 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>517</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-15.jpg?v=1798089344"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-15.jpg?v=1798175950"/>
     </item>
     <item>
       <title>Rassegna di lunedì 14 dicembre 2026</title>
@@ -120,18 +131,7 @@
       <pubDate>Mon, 14 Dec 2026 06:30:00 +0100</pubDate>
       <itunes:duration>543</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-14.jpg?v=1798089344"/>
-    </item>
-    <item>
-      <title>Rassegna di venerdì 11 dicembre 2026</title>
-      <description><![CDATA[<p>Condono ancora in sospeso, Meloni in Parlamento, rinvio del prestito all&#x27;Ucraina, Eisenkot premier, nuova falla IIS sotto attacco ed euro digitale.</p><p>Fonti:</p><ul><li><a href="https://www.ilfattoquotidiano.it/2026/12/10/condono-maggioranza-panne-emendamento-slitta/8598155/">Il Fatto Quotidiano - Condono, l&#x27;emendamento del governo slitta</a></li><li><a href="https://www.ansa.it/sito/notizie/economia/2026/12/10/dietrofront-sul-superbonus-piu-fondi-per-lia_a9989c02-1412-49f4-9bdc-8c6c03cd25fb.html">ANSA - Dietrofront sul Superbonus, più fondi per l&#x27;IA</a></li><li><a href="https://www.ansa.it/sito/notizie/politica/2026/12/10/manovra-depositati-5-emendamenti-del-governo-dal-superbonus-allia_fa34124c-3498-48b8-9fcb-89702eaa21b5.html">ANSA - Manovra, depositati 5 emendamenti del governo</a></li><li><a href="https://www.lapresse.it/politica/2026/12/10/meloni-in-parlamento-in-vista-del-consiglio-ue-accordo-sul-bilancio-lontano-proposta-irricevibile-la-diretta/">LaPresse - Meloni in Parlamento prima del Consiglio europeo</a></li><li><a href="https://alground.com/site/meloni-libia-fuori-guerra-russia-ucraina/64241/">Alground - Meloni, la Libia fuori dalla guerra Russia-Ucraina</a></li><li><a href="https://www.agenzianova.com/news/ue-con-97-si-aula-senato-approva-risoluzione-maggioranza-su-comunicazioni-meloni/">Agenzia Nova - Il Senato approva la risoluzione di maggioranza</a></li><li><a href="https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate">Al Jazeera - EU delays budget and Ukraine funding talks</a></li><li><a href="https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia">Al Jazeera - Ukraine, US and Europe weigh peace talks with Russia</a></li><li><a href="https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/">Kyiv Independent - Russian ballistic missiles rock Kyiv</a></li><li><a href="https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm">Al Jazeera - Eisenkot becomes Israel&#x27;s new prime minister</a></li><li><a href="https://cert.europa.eu/publications/security-advisories/2026-024/">CERT-EU - Critical vulnerabilities in IIS, .NET Framework and HTTP.sys</a></li><li><a href="https://www.rescana.com/post/microsoft-iis-cve-2026-105519-flaw-exploited-to-bypass-access-restrictions-install-out-of-band-update-now">Rescana - Microsoft IIS flaw, out-of-band update</a></li><li><a href="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html">The Hacker News - F5 warns of two actively exploited flaws</a></li><li><a href="https://agensalute.it/2026/12/10/asl2-savona-sicurezza-informatica-garantita-piena-collaborazione-indagini-furto-dati-atsl-non-confermato/">AgenSalute - ASL2 Savona, furto di dati non confermato</a></li><li><a href="https://www.savonanews.it/2026/12/10/leggi-notizia/argomenti/cronaca-2/articolo/hacker-asl2-savonese-furto-non-confermato.html">Savonanews - Ats Liguria, nessuna prova di intrusione</a></li><li><a href="https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_82aacb86-9a9f-48e4-acdf-bad56307c2e3.html">ANSA - Dario Amodei Persona dell&#x27;Anno di Time</a></li><li><a href="https://www.ansa.it/sito/notizie/economia/2026/12/10/euro-digitale-dal-caffe-alla-spesa-ecco-come-funzionera_d9ceb783-933a-4fef-9649-37e85e8a33f2.html">ANSA - Euro digitale, come funzionerà</a></li><li><a href="https://arenadigitale.it/2026/12/10/euro-digitale-raggiunto-laccordo-tra-consiglio-ue-e-parlamento-tutte-le-novita/">Arena Digitale - Euro digitale, accordo tra Consiglio e Parlamento</a></li><li><a href="https://www.easynewsweb.com/2026/12/10/newsletter-del-10-dicembre-2026/">Easy News - Newsletter del Garante privacy del 10 dicembre</a></li><li><a href="https://www.agensir.it/quotidiano/2026/12/10/migranti-garante-privacy-servono-tutele-sui-dati-personali-nei-rimpatri-digitalizzati-attenzione-alluso-dellintelligenza-artificiale/">AgenSIR - Garante privacy sui rimpatri digitalizzati</a></li><li><a href="https://comune.tassarolo.al.it/novita/sospensione-temporanea-dei-servizi-anagrafe-anpr-e-stato-civile-ansc-sabato-12-dicembre-2026/">Comune di Tassarolo - Sospensione ANPR e ANSC il 12 dicembre</a></li></ul>]]></description>
-      <itunes:summary>Condono ancora in sospeso, Meloni in Parlamento, rinvio del prestito all&#x27;Ucraina, Eisenkot premier, nuova falla IIS sotto attacco ed euro digitale.</itunes:summary>
-      <enclosure url="https://giovannidad.github.io/rassegna-stampa/audio/2026-12-11.mp3" length="3457440" type="audio/mpeg"/>
-      <guid isPermaLink="false">rassegna-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
-      <itunes:duration>576</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-11.jpg?v=1798089344"/>
+      <itunes:image href="https://giovannidad.github.io/rassegna-stampa/covers/2026-12-14.jpg?v=1798175950"/>
     </item>
   </channel>
 </rss>
